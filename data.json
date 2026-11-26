@@ -3525,7 +3525,726 @@
     "pl": "ciasto, tort",
     "topic": "Nowe HSK3_4"
   },
-
+  {
+    "hanzi": "当然",
+    "pinyin": "dāngrán",
+    "pl": "oczywiście, naturalnie",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "到处",
+    "pinyin": "dàochù",
+    "pl": "wszędzie",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "得",
+    "pinyin": "dé",
+    "pl": "dostać, otrzymać",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "得到",
+    "pinyin": "dédào",
+    "pl": "otrzymać, uzyskać",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "得分",
+    "pinyin": " défēn",
+    "pl": "zdobywać punkty; wynik, liczba punktów",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "的话",
+    "pinyin": "dehuà",
+    "pl": "jeśli, jeżeli (partykuła w zdaniu warunkowym)",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "得",
+    "pinyin": "děi",
+    "pl": "musieć, potrzebować",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "灯",
+    "pinyin": "dēng",
+    "pl": "lampa, światło",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "地",
+    "pinyin": "dì",
+    "pl": "ziemia, grunt, ląd",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "地点",
+    "pinyin": "dìdiǎn",
+    "pl": "miejsce, lokalizacja",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "地方",
+    "pinyin": "dìfang",
+    "pl": "miejsce",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "地图",
+    "pinyin": "dìtú",
+    "pl": "mapa",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "电",
+    "pinyin": "diàn",
+    "pl": "elektryczność, prąd",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "电梯",
+    "pinyin": "diàntī",
+    "pl": "winda",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "电子书",
+    "pinyin": "diànzǐshū",
+    "pl": "e-book, książka elektroniczna",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "丢",
+    "pinyin": "diū",
+    "pl": "zgubić, wyrzucić",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "东",
+    "pinyin": "dōng",
+    "pl": "wschód",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "东北",
+    "pinyin": "dōngběi",
+    "pl": "północny wschód",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "东方",
+    "pinyin": "dōngfāng",
+    "pl": "wschód, wschodnia strona",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "东南",
+    "pinyin": "dōngnán",
+    "pl": "południowy wschód",
+    "topic": "Nowe HSK3_5"
+  },
+  {
+    "hanzi": "冬天",
+    "pinyin": "dōngtiān",
+    "pl": "zima",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "懂得",
+    "pinyin": "dǒngde",
+    "pl": "rozumieć, pojmować",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "动物",
+    "pinyin": "dòngwù",
+    "pl": "zwierzę",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "动物园",
+    "pinyin": "dòngwùyuán",
+    "pl": "ogród zoologiczny, zoo",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "短",
+    "pinyin": "duǎn",
+    "pl": "krótki",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "短裤",
+    "pinyin": "duǎnkù",
+    "pl": "krótkie spodenki",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "段",
+    "pinyin": "duàn",
+    "pl": "odcinek, fragment (klasyfikator)",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "锻炼",
+    "pinyin": "duànliàn",
+    "pl": "ćwiczyć, trenować",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "对话",
+    "pinyin": "duìhuà",
+    "pl": "dialog, rozmowa",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "饿",
+    "pinyin": "è",
+    "pl": "głodny",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "而且",
+    "pinyin": "érqiě",
+    "pl": "a ponadto, co więcej",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "耳朵",
+    "pinyin": "ěrduo",
+    "pl": "ucho",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "耳机",
+    "pinyin": "ěrjī",
+    "pl": "słuchawki",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "发",
+    "pinyin": "fā",
+    "pl": "wysyłać, wydawać",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "发烧",
+    "pinyin": "fāshāo",
+    "pl": "mieć gorączkę",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "发生",
+    "pinyin": "fāshēng",
+    "pl": "wydarzyć się, zdarzyć się",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "发现",
+    "pinyin": "fāxiàn",
+    "pl": "odkryć, zauważyć",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "发展",
+    "pinyin": "fāzhǎn",
+    "pl": "rozwijać się, rozwój",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "方便",
+    "pinyin": "fāngbiàn",
+    "pl": "wygodny, dogodny",
+    "topic": "Nowe HSK3_6"
+  },
+  {
+    "hanzi": "方便面",
+    "pinyin": "fāngbiànmiàn",
+    "pl": "makaron błyskawiczny, zupka instant",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "方法",
+    "pinyin": "fāngfǎ",
+    "pl": "metoda, sposób",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "方向",
+    "pinyin": "fāngxiàng",
+    "pl": "kierunek",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "房子",
+    "pinyin": "fángzi",
+    "pl": "dom, mieszkanie",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "放",
+    "pinyin": "fàng",
+    "pl": "położyć, umieścić",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "放假",
+    "pinyin": "fàngjià",
+    "pl": "mieć wolne, mieć wakacje",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "放心",
+    "pinyin": "fàngxīn",
+    "pl": "uspokoić się, nie martwić się",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "放学",
+    "pinyin": "fàngxué",
+    "pl": "kończyć lekcje",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "分开",
+    "pinyin": "fēnkāi",
+    "pl": "rozdzielić, rozłączyć",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "风",
+    "pinyin": "fēng",
+    "pl": "wiatr",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "封",
+    "pinyin": "fēng",
+    "pl": "klasyfikator listów; zapieczętować",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "夫妻",
+    "pinyin": "fūqī",
+    "pl": "mąż i żona, małżeństwo",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "服务",
+    "pinyin": "fúwù",
+    "pl": "obsługiwać, świadczyć usługi",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "附近",
+    "pinyin": "fùjìn",
+    "pl": "okolica, pobliże",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "复习",
+    "pinyin": "fùxí",
+    "pl": "powtarzać materiał",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "该",
+    "pinyin": "gāi",
+    "pl": "powinien, należy",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "干净",
+    "pinyin": "gānjìng",
+    "pl": "czysty",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "感兴趣",
+    "pinyin": "gǎn xìngqù",
+    "pl": "interesować się czymś, być czymś zainteresowanym",
+    "topic": "Nowe HSK3_7"
+  },
+  {
+    "hanzi": "感到",
+    "pinyin": "gǎndào",
+    "pl": "odczuwać, czuć",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "感冒",
+    "pinyin": "gǎnmào",
+    "pl": "przeziębienie; przeziębić się",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "干",
+    "pinyin": "gàn",
+    "pl": "robić, pracować",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "刚",
+    "pinyin": "gāng",
+    "pl": "właśnie, dopiero co",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "刚才",
+    "pinyin": "gāngcái",
+    "pl": "przed chwilą",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "刚刚",
+    "pinyin": "gānggāng",
+    "pl": "właśnie, przed momentem",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "高铁",
+    "pinyin": "gāotiě",
+    "pl": "szybka kolej, pociąg dużych prędkości",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "根据",
+    "pinyin": "gēnjù",
+    "pl": "na podstawie, według",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "更",
+    "pinyin": "gèng",
+    "pl": "bardziej, jeszcze bardziej",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "公斤",
+    "pinyin": "gōngjīn",
+    "pl": "kilogram",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "公园",
+    "pinyin": "gōngyuán",
+    "pl": "park",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "工作日",
+    "pinyin": "gōngzuòrì",
+    "pl": "dzień roboczy",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "故事",
+    "pinyin": "gùshi",
+    "pl": "historia, opowieść",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "刮",
+    "pinyin": "guā",
+    "pl": "skrobać, zeskrobywać; wiać (o wietrze)",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "关",
+    "pinyin": "guān",
+    "pl": "zamykać, wyłączać; przejście, przełęcz",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "关机",
+    "pinyin": "guānjī",
+    "pl": "wyłączać urządzenie",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "关系",
+    "pinyin": "guānxì",
+    "pl": "relacja, związek; dotyczyć",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "关心",
+    "pinyin": "guānxīn",
+    "pl": "troszczyć się, interesować się kimś",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "关于",
+    "pinyin": "guānyú",
+    "pl": "o, dotyczący, w sprawie",
+    "topic": "Nowe HSK3_8"
+  },
+  {
+    "hanzi": "关注",
+    "pinyin": "guānzhù",
+    "pl": "zwracać uwagę na, śledzić",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "国家",
+    "pinyin": "guójiā",
+    "pl": "państwo, kraj",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "过节",
+    "pinyin": "guòjié",
+    "pl": "obchodzić święto",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "过去",
+    "pinyin": "guòqù",
+    "pl": "przeszłość",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "海",
+    "pinyin": "hǎi",
+    "pl": "morze",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "害怕",
+    "pinyin": "hàipà",
+    "pl": "bać się",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "好多",
+    "pinyin": "hǎoduō",
+    "pl": "wiele, bardzo dużo",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "好久",
+    "pinyin": "hǎojiǔ",
+    "pl": "długi czas",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "好像",
+    "pinyin": "hǎoxiàng",
+    "pl": "wydawać się, jakby; prawdopodobnie",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "号码",
+    "pinyin": "hàomǎ",
+    "pl": "numer, kod",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "河",
+    "pinyin": "hé",
+    "pl": "rzeka",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "合适",
+    "pinyin": "héshì",
+    "pl": "odpowiedni, pasujący",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "黑板",
+    "pinyin": "hēibǎn",
+    "pl": "tablica",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "红绿灯",
+    "pinyin": "hónglǜdēng",
+    "pl": "sygnalizacja świetlna",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "后来",
+    "pinyin": "hòulái",
+    "pl": "później, następnie",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "后年",
+    "pinyin": "hòunián",
+    "pl": "pojutrze (o roku), za dwa lata",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "后天",
+    "pinyin": "hòutiān",
+    "pl": "pojutrze",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "护照",
+    "pinyin": "hùzhào",
+    "pl": "paszport",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "花园",
+    "pinyin": "huāyuán",
+    "pl": "ogród",
+    "topic": "Nowe HSK3_9"
+  },
+  {
+    "hanzi": "画家",
+    "pinyin": "huàjiā",
+    "pl": "malarz, artysta",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "欢迎",
+    "pinyin": "huānyíng",
+    "pl": "witać, powitać",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "还",
+    "pinyin": "huán",
+    "pl": "zwracać, oddawać",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "环境",
+    "pinyin": "huánjìng",
+    "pl": "środowisko, otoczenie",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "换",
+    "pinyin": "huàn",
+    "pl": "wymieniać, zamieniać",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "黄色",
+    "pinyin": "huángsè",
+    "pl": "żółty",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "回答",
+    "pinyin": "huídá",
+    "pl": "odpowiadać",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "会",
+    "pinyin": "huì",
+    "pl": "spotkanie, zebranie",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "会议",
+    "pinyin": "huìyì",
+    "pl": "spotkanie, konferencja",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "或",
+    "pinyin": "huò",
+    "pl": "lub, albo; być może",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "或者",
+    "pinyin": "huòzhě",
+    "pl": "lub, albo",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "鸡",
+    "pinyin": "jī",
+    "pl": "kurczak",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "几乎",
+    "pinyin": "jīhū",
+    "pl": "prawie, niemal",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "机会",
+    "pinyin": "jīhuì",
+    "pl": "okazja, szansa",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "极",
+    "pinyin": "jí",
+    "pl": "niezwykle, bardzo",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "急",
+    "pinyin": "jí",
+    "pl": "pilny, nagły; martwić się",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "记",
+    "pinyin": "jì",
+    "pl": "pamiętać, zapamiętać",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "季",
+    "pinyin": "jì",
+    "pl": "pora roku, sezon",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "季节",
+    "pinyin": "jìjié",
+    "pl": "pora roku, sezon",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "加",
+    "pinyin": "jiā",
+    "pl": "dodawać",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "假期",
+    "pinyin": "jiàqī",
+    "pl": "wakacje, urlop",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "坚持",
+    "pinyin": "jiānchí",
+    "pl": "wytrwać, upierać się",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "检查",
+    "pinyin": "jiǎnchá",
+    "pl": "sprawdzać, kontrolować",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "简单",
+    "pinyin": "jiǎndān",
+    "pl": "prosty, łatwy",
+    "topic": "Nowe HSK3_10"
+  },
+  {
+    "hanzi": "检票",
+    "pinyin": "jiǎnpiào",
+    "pl": "sprawdzać bilety, kontrola biletów",
+    "topic": "Nowe HSK3_10"
+  },
   
 { "hanzi": "安徽", "pinyin": "Ānhuī", "pl": "Anhui", "topic": "Prowincje" },
 { "hanzi": "福建", "pinyin": "Fújiàn", "pl": "Fujian", "topic": "Prowincje" },
