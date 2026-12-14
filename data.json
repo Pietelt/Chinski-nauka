@@ -5990,5 +5990,113 @@
     "pinyin": "xióng māo",
     "pl": "kot",
     "topic": "czas_gramatyka_4"
+  },
+  {
+    "hanzi": "见面",
+    "pinyin": "jiànmiàn",
+    "pl": "spotkać się",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "考试",
+    "pinyin": "kǎoshì",
+    "pl": "zdawać egzamin; egzamin",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "睡觉",
+    "pinyin": "shuìjiào",
+    "pl": "spać",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "散步",
+    "pinyin": "sànbù",
+    "pl": "spacerować",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "结婚",
+    "pinyin": "jiéhūn",
+    "pl": "wziąć ślub; pobrać się",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "离婚",
+    "pinyin": "líhūn",
+    "pl": "rozwieść się",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "聊天",
+    "pinyin": "liáotiān",
+    "pl": "rozmawiać, pogawędzić",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "打工",
+    "pinyin": "dǎgōng",
+    "pl": "pracować dorywczo",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "照相",
+    "pinyin": "zhàoxiàng",
+    "pl": "robić zdjęcia",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "跳舞",
+    "pinyin": "tiàowǔ",
+    "pl": "tańczyć",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "起床",
+    "pinyin": "qǐchuáng",
+    "pl": "wstawać z łóżka",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "吹牛",
+    "pinyin": "chuīniú",
+    "pl": "przechwalać się, zmyślać",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "排队",
+    "pinyin": "páiduì",
+    "pl": "stać w kolejce; ustawiać się w kolejce",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "签名",
+    "pinyin": "qiānmíng",
+    "pl": "podpisywać się; podpis",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "跑步",
+    "pinyin": "pǎobù",
+    "pl": "biegać",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "生气",
+    "pinyin": "shēngqì",
+    "pl": "złościć się",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "吸烟",
+    "pinyin": "xīyān",
+    "pl": "palić papierosy",
+    "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "投票",
+    "pinyin": "tóupiào",
+    "pl": "głosować; oddać głos",
+    "topic": "gramatyka_czasowniki_1"
   }
 ]
