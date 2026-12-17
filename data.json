@@ -6098,5 +6098,6005 @@
     "pinyin": "tóupiào",
     "pl": "głosować; oddać głos",
     "topic": "gramatyka_czasowniki_1"
+  },
+  {
+    "hanzi": "啊",
+    "pinyin": "ā",
+    "pl": "ah, och (wykrzyknik)",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "爱情",
+    "pinyin": "àiqíng",
+    "pl": "miłość",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "爱心",
+    "pinyin": "àixīn",
+    "pl": "współczucie, troska, życzliwość",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "安检",
+    "pinyin": "ānjiǎn",
+    "pl": "kontrola bezpieczeństwa; przeprowadzać kontrolę bezpieczeństwa",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "安排",
+    "pinyin": "ānpái",
+    "pl": "planować, organizować",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "按",
+    "pinyin": "àn",
+    "pl": "naciskać; według, zgodnie z",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "按时",
+    "pinyin": "ànshí",
+    "pl": "punktualnie, o czasie",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "按照",
+    "pinyin": "ànzhào",
+    "pl": "według, zgodnie z",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "白酒",
+    "pinyin": "báijiǔ",
+    "pl": "mocny chiński napój alkoholowy",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "办公",
+    "pinyin": "bàngōng",
+    "pl": "pracować biurowo, zajmować się sprawami służbowymi",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "办理",
+    "pinyin": "bànlǐ",
+    "pl": "załatwiać, przetwarzać (sprawę)",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "办事",
+    "pinyin": "bànshì",
+    "pl": "załatwiać sprawy, zajmować się sprawami",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "棒",
+    "pinyin": "bàng",
+    "pl": "świetny, doskonały; kij, pałka",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "保护",
+    "pinyin": "bǎohù",
+    "pl": "chronić, ochraniać",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "保证",
+    "pinyin": "bǎozhèng",
+    "pl": "gwarantować, zapewniać; gwarancja",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "抱",
+    "pinyin": "bào",
+    "pl": "trzymać w ramionach, obejmować",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "报考",
+    "pinyin": "bàokǎo",
+    "pl": "zgłaszać się na egzamin",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "报名",
+    "pinyin": "bàomíng",
+    "pl": "zapisywać się, rejestrować",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "抱歉",
+    "pinyin": "bàoqiàn",
+    "pl": "przepraszać; przykro mi",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "背",
+    "pinyin": "bēi",
+    "pl": "nosić na plecach",
+    "topic": "hsk4_1"
+  },
+  {
+    "hanzi": "背包",
+    "pinyin": "bēibāo",
+    "pl": "plecak",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "北部",
+    "pinyin": "běibù",
+    "pl": "północna część, północ",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "倍",
+    "pinyin": "bèi",
+    "pl": "razy, krotność (klasyfikator)",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "本科",
+    "pinyin": "běnkē",
+    "pl": "studia licencjackie/inżynierskie; studia pierwszego stopnia",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "本来",
+    "pinyin": "běnlái",
+    "pl": "pierwotny, pierwotnie; właściwie, tak naprawdę",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "笨",
+    "pinyin": "bèn",
+    "pl": "głupi, nierozgarnięty",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "鼻子",
+    "pinyin": "bízi",
+    "pl": "nos",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "笔试",
+    "pinyin": "bǐshì",
+    "pl": "egzamin pisemny; zdawać egzamin pisemny",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "毕业",
+    "pinyin": "bìyè",
+    "pl": "ukończyć szkołę lub studia",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "毕业生",
+    "pinyin": "bìyèshēng",
+    "pl": "absolwent",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "便于",
+    "pinyin": "biànyú",
+    "pl": "być dogodnym dla, ułatwiać",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "标准",
+    "pinyin": "biāozhǔn",
+    "pl": "standard; standardowy, typowy",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "表",
+    "pinyin": "biǎo",
+    "pl": "zegarek, miernik, tabela, formularz; wyrażać",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "表格",
+    "pinyin": "biǎogé",
+    "pl": "formularz, tabela",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "表示",
+    "pinyin": "biǎoshì",
+    "pl": "wyrażać, oznaczać, pokazywać",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "表现",
+    "pinyin": "biǎoxiàn",
+    "pl": "pokazywać, prezentować, występować",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "表扬",
+    "pinyin": "biǎoyáng",
+    "pl": "chwalić, wyrażać uznanie",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "饼干",
+    "pinyin": "bǐnggān",
+    "pl": "herbatnik, krakers",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "并",
+    "pinyin": "bìng",
+    "pl": "łączyć; właściwie, rzeczywiście; i, również",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "并且",
+    "pinyin": "bìngqiě",
+    "pl": "a ponadto, co więcej",
+    "topic": "hsk4_2"
+  },
+  {
+    "hanzi": "播放",
+    "pinyin": "bōfàng",
+    "pl": "nadawać, odtwarzać",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "博士",
+    "pinyin": "bóshì",
+    "pl": "doktor (tytuł naukowy)",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "不必",
+    "pinyin": "búbì",
+    "pl": "nie trzeba, nie ma potrzeby",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "不便",
+    "pinyin": "búbiàn",
+    "pl": "niewygodny, niedogodny; być w trudnej sytuacji finansowej",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "不断",
+    "pinyin": "búduàn",
+    "pl": "nieustanny; nieustannie, bez przerwy",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "不够",
+    "pinyin": "búgòu",
+    "pl": "nie wystarczać, być niewystarczającym",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "不过",
+    "pinyin": "búguò",
+    "pl": "ale, jednak; tylko, zaledwie",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "不论",
+    "pinyin": "búlùn",
+    "pl": "bez względu na, niezależnie od",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "步",
+    "pinyin": "bù",
+    "pl": "krok, tempo",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "部",
+    "pinyin": "bù",
+    "pl": "dział, część; klasyfikator książek, maszyn itp.",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "不得不",
+    "pinyin": "bùdébù",
+    "pl": "być zmuszonym, musieć",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "部分",
+    "pinyin": "bùfen",
+    "pl": "część, porcja",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "不管",
+    "pinyin": "bùguǎn",
+    "pl": "niezależnie od, bez względu na",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "不光",
+    "pinyin": "bùguāng",
+    "pl": "nie tylko",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "不仅",
+    "pinyin": "bùjǐn",
+    "pl": "nie tylko",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "不满",
+    "pinyin": "bùmǎn",
+    "pl": "niezadowolony, niezaspokojony",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "部门",
+    "pinyin": "bùmén",
+    "pl": "dział, departament",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "不如",
+    "pinyin": "bùrú",
+    "pl": "nie dorównywać, być gorszym od",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "擦",
+    "pinyin": "cā",
+    "pl": "wycierać, pocierać",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "猜",
+    "pinyin": "cāi",
+    "pl": "zgadywać",
+    "topic": "hsk4_3"
+  },
+  {
+    "hanzi": "材料",
+    "pinyin": "cáiliào",
+    "pl": "materiał, dane",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "参观",
+    "pinyin": "cānguān",
+    "pl": "zwiedzać, odwiedzać",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "参赛",
+    "pinyin": "cānsài",
+    "pl": "brać udział w zawodach",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "餐厅",
+    "pinyin": "cāntīng",
+    "pl": "restauracja, stołówka",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "操场",
+    "pinyin": "cāochǎng",
+    "pl": "boisko, plac szkolny",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "厕所",
+    "pinyin": "cèsuǒ",
+    "pl": "toaleta",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "查看",
+    "pinyin": "chákàn",
+    "pl": "sprawdzać, przeglądać",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "茶叶",
+    "pinyin": "cháyè",
+    "pl": "liście herbaty, herbata sypana",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "查找",
+    "pinyin": "cházhǎo",
+    "pl": "szukać, wyszukiwać",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "差点儿",
+    "pinyin": "chàdiǎnr",
+    "pl": "prawie, omal",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "产生",
+    "pinyin": "chǎnshēng",
+    "pl": "wytwarzać, powodować, powstawać",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "厂",
+    "pinyin": "chǎng",
+    "pl": "fabryka, zakład",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "场",
+    "pinyin": "chǎng",
+    "pl": "klasyfikator wydarzeń, przedstawień itp.",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "超过",
+    "pinyin": "chāoguò",
+    "pl": "przekraczać, przewyższać",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "车速",
+    "pinyin": "chēsù",
+    "pl": "prędkość pojazdu",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "车位",
+    "pinyin": "chēwèi",
+    "pl": "miejsce parkingowe",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "城",
+    "pinyin": "chéng",
+    "pl": "miasto, miasteczko",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "乘",
+    "pinyin": "chéng",
+    "pl": "jechać (środkiem transportu), mnożyć",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "成功",
+    "pinyin": "chénggōng",
+    "pl": "odnieść sukces; udany, skuteczny",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "乘客",
+    "pinyin": "chéngkè",
+    "pl": "pasażer",
+    "topic": "hsk4_4"
+  },
+  {
+    "hanzi": "诚实",
+    "pinyin": "chéngshí",
+    "pl": "uczciwy, szczery",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "成为",
+    "pinyin": "chéngwéi",
+    "pl": "stać się",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "乘坐",
+    "pinyin": "chéngzuò",
+    "pl": "jechać, podróżować (środkiem transportu)",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "吃惊",
+    "pinyin": "chījīng",
+    "pl": "być zaskoczonym, zdumieć się",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "迟",
+    "pinyin": "chí",
+    "pl": "spóźniony, opóźniony",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "重",
+    "pinyin": "chóng",
+    "pl": "ponownie, jeszcze raz; powtarzać",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "重新",
+    "pinyin": "chóngxīn",
+    "pl": "ponownie, od nowa",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "出差",
+    "pinyin": "chūchāi",
+    "pl": "wyjeżdżać w podróż służbową",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "出口",
+    "pinyin": "chūkǒu",
+    "pl": "wyjście; eksportować",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "出现",
+    "pinyin": "chūxiàn",
+    "pl": "pojawiać się, występować",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "出行",
+    "pinyin": "chūxíng",
+    "pl": "podróżować, wychodzić",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "出租",
+    "pinyin": "chūzū",
+    "pl": "wynajmować (komuś)",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "厨房",
+    "pinyin": "chúfáng",
+    "pl": "kuchnia",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "厨师",
+    "pinyin": "chúshī",
+    "pl": "kucharz, szef kuchni",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "窗",
+    "pinyin": "chuāng",
+    "pl": "okno",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "窗户",
+    "pinyin": "chuānghu",
+    "pl": "okno",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "吹",
+    "pinyin": "chuī",
+    "pl": "dmuchać, wiać",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "词语",
+    "pinyin": "cíyǔ",
+    "pl": "słowo, wyrażenie",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "此",
+    "pinyin": "cǐ",
+    "pl": "ten, ta, to",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "此次",
+    "pinyin": "cǐ cì",
+    "pl": "tym razem",
+    "topic": "hsk4_5"
+  },
+  {
+    "hanzi": "此外",
+    "pinyin": "cǐwài",
+    "pl": "poza tym, ponadto",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "从此",
+    "pinyin": "cóngcǐ",
+    "pl": "odtąd, od tego momentu",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "从来",
+    "pinyin": "cónglái",
+    "pl": "zawsze, od zawsze",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "从中",
+    "pinyin": "cóngzhōng",
+    "pl": "spośród, z tego",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "粗",
+    "pinyin": "cū",
+    "pl": "gruby, szorstki, zgrubny",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "粗心",
+    "pinyin": "cūxīn",
+    "pl": "nieuważny, niedbały",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "村",
+    "pinyin": "cūn",
+    "pl": "wieś",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "存",
+    "pinyin": "cún",
+    "pl": "przechowywać, zachowywać, istnieć",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "错过",
+    "pinyin": "cuòguò",
+    "pl": "przegapić, stracić okazję",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "错误",
+    "pinyin": "cuòwù",
+    "pl": "błędny, niepoprawny; błąd",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "答应",
+    "pinyin": "dāying",
+    "pl": "zgadzać się, obiecywać, odpowiadać",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "答",
+    "pinyin": "dá",
+    "pl": "odpowiadać, udzielać odpowiedzi",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "答案",
+    "pinyin": "dá’àn",
+    "pl": "odpowiedź, rozwiązanie",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "达到",
+    "pinyin": "dádào",
+    "pl": "osiągać, dochodzić do",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "打招呼",
+    "pinyin": "dǎ zhāohu",
+    "pl": "witać się, pozdrawiać",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "打败",
+    "pinyin": "dǎbài",
+    "pl": "pokonać, zwyciężyć nad kimś",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "打工",
+    "pinyin": "dǎgōng",
+    "pl": "pracować dorywczo",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "打扰",
+    "pinyin": "dǎrǎo",
+    "pl": "przeszkadzać, niepokoić",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "打印",
+    "pinyin": "dǎyìn",
+    "pl": "drukować",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "打印机",
+    "pinyin": "dǎyìnjī",
+    "pl": "drukarka",
+    "topic": "hsk4_6"
+  },
+  {
+    "hanzi": "打折",
+    "pinyin": "dǎzhé",
+    "pl": "udzielać rabatu, przeceniać",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "打针",
+    "pinyin": "dǎzhēn",
+    "pl": "robić zastrzyk, otrzymać zastrzyk",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "大巴",
+    "pinyin": "dàbā",
+    "pl": "autokar, duży autobus",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "大大",
+    "pinyin": "dàdà",
+    "pl": "znacznie, w dużym stopniu",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "大夫",
+    "pinyin": "dàifu",
+    "pl": "lekarz",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "大量",
+    "pinyin": "dàliàng",
+    "pl": "duża ilość, wielka liczba",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "大赛",
+    "pinyin": "dàsài",
+    "pl": "duże zawody, wielki konkurs",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "大厅",
+    "pinyin": "dàtīng",
+    "pl": "hol, duża sala",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "大约",
+    "pinyin": "dàyuē",
+    "pl": "około, mniej więcej",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "大自然",
+    "pinyin": "dàzìrán",
+    "pl": "przyroda, świat naturalny",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "待",
+    "pinyin": "dāi",
+    "pl": "zostawać, przebywać",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "戴",
+    "pinyin": "dài",
+    "pl": "nosić (np. okulary, kapelusz), zakładać",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "袋子",
+    "pinyin": "dàizi",
+    "pl": "torba, worek",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "单位",
+    "pinyin": "dānwèi",
+    "pl": "jednostka, dział, zakład pracy",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "当",
+    "pinyin": "dāng",
+    "pl": "pełnić funkcję, być; w czasie gdy",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "当时",
+    "pinyin": "dāngshí",
+    "pl": "w tamtym czasie, wówczas",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "刀",
+    "pinyin": "dāo",
+    "pl": "nóż",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "导游",
+    "pinyin": "dǎoyóu",
+    "pl": "przewodnik; oprowadzać",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "倒",
+    "pinyin": "dào",
+    "pl": "przewracać się, upadać; jednak, natomiast",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "道",
+    "pinyin": "dào",
+    "pl": "droga, sposób, metoda; klasyfikator długich przedmiotów",
+    "topic": "hsk4_7"
+  },
+  {
+    "hanzi": "到底",
+    "pinyin": "dàodǐ",
+    "pl": "w końcu, ostatecznie, do samego końca",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "到来",
+    "pinyin": "dàolái",
+    "pl": "nadejść, przybyć",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "道路",
+    "pinyin": "dàolù",
+    "pl": "droga, szlak",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "道歉",
+    "pinyin": "dàoqiàn",
+    "pl": "przepraszać",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "得意",
+    "pinyin": "déyì",
+    "pl": "dumny z siebie, zadowolony z siebie",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "登机",
+    "pinyin": "dēngjī",
+    "pl": "wejść na pokład samolotu, odprawić się na lot",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "等",
+    "pinyin": "děng",
+    "pl": "i tak dalej; klasa, stopień; klasyfikator",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "等到",
+    "pinyin": "děngdào",
+    "pl": "aż do, do momentu gdy",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "低",
+    "pinyin": "dī",
+    "pl": "niski; obniżać",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "低价",
+    "pinyin": "dījià",
+    "pl": "niska cena",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "低温",
+    "pinyin": "dīwēn",
+    "pl": "niska temperatura",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "低于",
+    "pinyin": "dīyú",
+    "pl": "być niższym od, poniżej",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "底",
+    "pinyin": "dǐ",
+    "pl": "dno, podstawa",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "底下",
+    "pinyin": "dǐxia",
+    "pl": "pod spodem, poniżej",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "地球",
+    "pinyin": "dìqiú",
+    "pl": "Ziemia, planeta Ziemia",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "地址",
+    "pinyin": "dìzhǐ",
+    "pl": "adres",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "点名",
+    "pinyin": "diǎnmíng",
+    "pl": "sprawdzać obecność, wyczytywać nazwiska",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "点头",
+    "pinyin": "diǎntóu",
+    "pl": "kiwać głową",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "电动车",
+    "pinyin": "diàndòngchē",
+    "pl": "pojazd elektryczny, rower elektryczny",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "电视剧",
+    "pinyin": "diànshìjù",
+    "pl": "serial telewizyjny, dramat telewizyjny",
+    "topic": "hsk4_8"
+  },
+  {
+    "hanzi": "掉",
+    "pinyin": "diào",
+    "pl": "spadać, upuszczać",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "调查",
+    "pinyin": "diàochá",
+    "pl": "badać, przeprowadzać dochodzenie",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "订",
+    "pinyin": "dìng",
+    "pl": "zamawiać, rezerwować",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "定",
+    "pinyin": "dìng",
+    "pl": "ustalać, wyznaczać, określać",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "东部",
+    "pinyin": "dōngbù",
+    "pl": "wschodnia część",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "动车",
+    "pinyin": "dòngchē",
+    "pl": "pociąg elektryczny, pociąg dużych prędkości",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "动作",
+    "pinyin": "dòngzuò",
+    "pl": "ruch, działanie",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "读者",
+    "pinyin": "dúzhě",
+    "pl": "czytelnik",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "堵车",
+    "pinyin": "dǔchē",
+    "pl": "korek uliczny; utknąć w korku",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "度假",
+    "pinyin": "dùjià",
+    "pl": "spędzać urlop, wyjeżdżać na wakacje",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "肚子",
+    "pinyin": "dùzi",
+    "pl": "brzuch, żołądek",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "短信",
+    "pinyin": "duǎnxìn",
+    "pl": "SMS, wiadomość tekstowa",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "队",
+    "pinyin": "duì",
+    "pl": "drużyna, zespół; klasyfikator drużyn",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "对方",
+    "pinyin": "duìfāng",
+    "pl": "druga strona, rozmówca, kontrahent",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "对面",
+    "pinyin": "duìmiàn",
+    "pl": "po przeciwnej stronie, naprzeciwko",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "对于",
+    "pinyin": "duìyú",
+    "pl": "w odniesieniu do, co do",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "队员",
+    "pinyin": "duìyuán",
+    "pl": "członek drużyny",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "队长",
+    "pinyin": "duìzhǎng",
+    "pl": "kapitan drużyny",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "顿",
+    "pinyin": "dùn",
+    "pl": "klasyfikator posiłków i reprymend; zatrzymać się na chwilę",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "多么",
+    "pinyin": "duōme",
+    "pl": "jak bardzo, jaki (wykrzyknik)",
+    "topic": "hsk4_9"
+  },
+  {
+    "hanzi": "多数",
+    "pinyin": "duōshù",
+    "pl": "większość",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "多样",
+    "pinyin": "duōyàng",
+    "pl": "różnorodny, rozmaity",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "而",
+    "pinyin": "ér",
+    "pl": "ale, a, natomiast",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "儿童",
+    "pinyin": "értóng",
+    "pl": "dziecko, dzieci",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "发出",
+    "pinyin": "fāchū",
+    "pl": "wysyłać, wydawać (np. dźwięk)",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "发送",
+    "pinyin": "fāsòng",
+    "pl": "wysyłać, przesyłać",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "法",
+    "pinyin": "fǎ",
+    "pl": "prawo, metoda",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "法律",
+    "pinyin": "fǎlǜ",
+    "pl": "prawo (system prawny)",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "翻译",
+    "pinyin": "fānyì",
+    "pl": "tłumaczyć; tłumaczenie",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "烦",
+    "pinyin": "fán",
+    "pl": "zirytowany, znudzony; irytować",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "烦恼",
+    "pinyin": "fánnǎo",
+    "pl": "zmartwiony, zatroskany",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "反对",
+    "pinyin": "fǎnduì",
+    "pl": "sprzeciwiać się, być przeciwko",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "方面",
+    "pinyin": "fāngmiàn",
+    "pl": "aspekt, strona",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "方式",
+    "pinyin": "fāngshì",
+    "pl": "sposób, metoda",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "房东",
+    "pinyin": "fángdōng",
+    "pl": "właściciel mieszkania, wynajmujący",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "房租",
+    "pinyin": "fángzū",
+    "pl": "czynsz, opłata za wynajem",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "放弃",
+    "pinyin": "fàngqì",
+    "pl": "rezygnować, poddawać się",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "放松",
+    "pinyin": "fàngsōng",
+    "pl": "rozluźniać się, odpoczywać",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "费",
+    "pinyin": "fèi",
+    "pl": "opłata, koszt; wydawać (pieniądze)",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "费用",
+    "pinyin": "fèiyòng",
+    "pl": "koszt, wydatek, opłata",
+    "topic": "hsk4_10"
+  },
+  {
+    "hanzi": "分数",
+    "pinyin": "fēnshù",
+    "pl": "wynik, ocena, ułamek",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "分为",
+    "pinyin": "fēnwéi",
+    "pl": "dzielić się na, być podzielonym na",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "份",
+    "pinyin": "fèn",
+    "pl": "klasyfikator egzemplarzy, porcji, udziałów",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "丰富",
+    "pinyin": "fēngfù",
+    "pl": "bogaty, obfity",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "风景",
+    "pinyin": "fēngjǐng",
+    "pl": "krajobraz, widok",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "否则",
+    "pinyin": "fǒuzé",
+    "pl": "w przeciwnym razie",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "幅",
+    "pinyin": "fú",
+    "pl": "klasyfikator obrazów, zdjęć itp.",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "符合",
+    "pinyin": "fúhé",
+    "pl": "pasować do, odpowiadać, być zgodnym z",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "付",
+    "pinyin": "fù",
+    "pl": "płacić",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "父母",
+    "pinyin": "fùmǔ",
+    "pl": "rodzice",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "父女",
+    "pinyin": "fùnǚ",
+    "pl": "ojciec i córka",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "父亲",
+    "pinyin": "fùqīn",
+    "pl": "ojciec",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "复印",
+    "pinyin": "fùyìn",
+    "pl": "kserować, kopiować",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "复杂",
+    "pinyin": "fùzá",
+    "pl": "skomplikowany, złożony",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "负责",
+    "pinyin": "fùzé",
+    "pl": "być odpowiedzialnym; odpowiedzialny",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "负责人",
+    "pinyin": "fùzérén",
+    "pl": "osoba odpowiedzialna, kierownik",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "父子",
+    "pinyin": "fùzǐ",
+    "pl": "ojciec i syn",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "改",
+    "pinyin": "gǎi",
+    "pl": "zmieniać, poprawiać",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "改变",
+    "pinyin": "gǎibiàn",
+    "pl": "zmieniać, zmiana",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "干",
+    "pinyin": "gān",
+    "pl": "suchy; suszona żywność",
+    "topic": "hsk4_11"
+  },
+  {
+    "hanzi": "干杯",
+    "pinyin": "gānbēi",
+    "pl": "wznosić toast, na zdrowie",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "赶",
+    "pinyin": "gǎn",
+    "pl": "spieszyć się, doganiać",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "敢",
+    "pinyin": "gǎn",
+    "pl": "odważyć się, mieć odwagę",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "感",
+    "pinyin": "gǎn",
+    "pl": "odczucie, uczucie (jako człon wyrazów)",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "感动",
+    "pinyin": "gǎndòng",
+    "pl": "być wzruszonym; wzruszać",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "赶紧",
+    "pinyin": "gǎnjǐn",
+    "pl": "szybko, niezwłocznie",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "感觉",
+    "pinyin": "gǎnjué",
+    "pl": "uczucie, wrażenie; odczuwać",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "赶快",
+    "pinyin": "gǎnkuài",
+    "pl": "szybko, natychmiast",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "感情",
+    "pinyin": "gǎnqíng",
+    "pl": "uczucia, emocje",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "感人",
+    "pinyin": "gǎnrén",
+    "pl": "wzruszający, poruszający",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "赶上",
+    "pinyin": "gǎnshàng",
+    "pl": "dogonić, nadążyć",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "感受",
+    "pinyin": "gǎnshòu",
+    "pl": "odczucie, doświadczenie; odczuwać",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "感谢",
+    "pinyin": "gǎnxiè",
+    "pl": "dziękować",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "干活儿",
+    "pinyin": "gànhuór",
+    "pl": "pracować, wykonywać pracę",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "钢琴",
+    "pinyin": "gāngqín",
+    "pl": "fortepian, pianino",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "高价",
+    "pinyin": "gāojià",
+    "pl": "wysoka cena",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "高考",
+    "pinyin": "gāokǎo",
+    "pl": "chiński egzamin wstępny na studia",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "高速",
+    "pinyin": "gāosù",
+    "pl": "duża prędkość, szybki",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "高温",
+    "pinyin": "gāowēn",
+    "pl": "wysoka temperatura",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "高于",
+    "pinyin": "gāoyú",
+    "pl": "być wyższym od, przewyższać",
+    "topic": "hsk4_12"
+  },
+  {
+    "hanzi": "胳膊",
+    "pinyin": "gēbo",
+    "pl": "ramię",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "歌声",
+    "pinyin": "gēshēng",
+    "pl": "śpiew, głos śpiewający",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "歌手",
+    "pinyin": "gēshǒu",
+    "pl": "piosenkarz, piosenkarka",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "各",
+    "pinyin": "gè",
+    "pl": "każdy; odpowiednio",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "各地",
+    "pinyin": "gèdì",
+    "pl": "różne miejsca, rozmaite regiony",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "各个",
+    "pinyin": "gègè",
+    "pl": "każdy, poszczególny",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "各位",
+    "pinyin": "gèwèi",
+    "pl": "wszyscy państwo (forma grzecznościowa)",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "各种",
+    "pinyin": "gèzhǒng",
+    "pl": "różne rodzaje, wszelkiego rodzaju",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "更加",
+    "pinyin": "gèngjiā",
+    "pl": "jeszcze bardziej",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "工厂",
+    "pinyin": "gōngchǎng",
+    "pl": "fabryka",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "功夫",
+    "pinyin": "gōngfu",
+    "pl": "kung-fu; umiejętność, wysiłek",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "公共",
+    "pinyin": "gōnggòng",
+    "pl": "publiczny, wspólny",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "功课",
+    "pinyin": "gōngkè",
+    "pl": "zadanie szkolne, praca domowa",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "公里",
+    "pinyin": "gōnglǐ",
+    "pl": "kilometr",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "公路",
+    "pinyin": "gōnglù",
+    "pl": "droga, szosa",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "工人",
+    "pinyin": "gōngrén",
+    "pl": "robotnik, pracownik",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "工资",
+    "pinyin": "gōngzī",
+    "pl": "wynagrodzenie, pensja",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "共",
+    "pinyin": "gòng",
+    "pl": "razem, łącznie",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "共同",
+    "pinyin": "gòngtóng",
+    "pl": "wspólny, łączny",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "够",
+    "pinyin": "gòu",
+    "pl": "wystarczać; wystarczająco",
+    "topic": "hsk4_13"
+  },
+  {
+    "hanzi": "购买",
+    "pinyin": "gòumǎi",
+    "pl": "kupować, nabywać",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "购物",
+    "pinyin": "gòuwù",
+    "pl": "robić zakupy",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "估计",
+    "pinyin": "gūjì",
+    "pl": "szacować, przypuszczać",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "姑娘",
+    "pinyin": "gūniang",
+    "pl": "dziewczyna",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "鼓励",
+    "pinyin": "gǔlì",
+    "pl": "zachęcać, dodawać otuchy",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "顾客",
+    "pinyin": "gùkè",
+    "pl": "klient, kupujący",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "故意",
+    "pinyin": "gùyì",
+    "pl": "celowo, umyślnie",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "挂",
+    "pinyin": "guà",
+    "pl": "wieszać, zawieszać",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "关键",
+    "pinyin": "guānjiàn",
+    "pl": "kluczowy, najważniejszy; sedno",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "观看",
+    "pinyin": "guānkàn",
+    "pl": "oglądać, przyglądać się",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "观众",
+    "pinyin": "guānzhòng",
+    "pl": "publiczność, widzowie",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "管",
+    "pinyin": "guǎn",
+    "pl": "kontrolować, zarządzać, opiekować się; rura; klasyfikator rur",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "管理",
+    "pinyin": "guǎnlǐ",
+    "pl": "zarządzać, kierować",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "光",
+    "pinyin": "guāng",
+    "pl": "światło, promień; gładki, błyszczący; zużyty; tylko",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "广播",
+    "pinyin": "guǎngbō",
+    "pl": "nadawać, transmitować; audycja radiowa",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "广告",
+    "pinyin": "guǎnggào",
+    "pl": "reklama",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "逛",
+    "pinyin": "guàng",
+    "pl": "spacerować, przechadzać się, oglądać sklepy",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "规定",
+    "pinyin": "guīdìng",
+    "pl": "ustalać, przepisywać; regulamin, przepis",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "国籍",
+    "pinyin": "guójí",
+    "pl": "narodowość, obywatelstwo",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "国际",
+    "pinyin": "guójì",
+    "pl": "międzynarodowy; świat",
+    "topic": "hsk4_14"
+  },
+  {
+    "hanzi": "果汁",
+    "pinyin": "guǒzhī",
+    "pl": "sok owocowy",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "过程",
+    "pinyin": "guòchéng",
+    "pl": "proces, przebieg",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "海洋",
+    "pinyin": "hǎiyáng",
+    "pl": "ocean, morze",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "害羞",
+    "pinyin": "hàixiū",
+    "pl": "nieśmiały, wstydliwy",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "寒假",
+    "pinyin": "hánjià",
+    "pl": "ferie zimowe",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "寒冷",
+    "pinyin": "hánlěng",
+    "pl": "zimny, mroźny",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "喊",
+    "pinyin": "hǎn",
+    "pl": "krzyczeć, wołać",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "汗",
+    "pinyin": "hàn",
+    "pl": "pot",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "航班",
+    "pinyin": "hángbān",
+    "pl": "lot (samolotem)",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "好处",
+    "pinyin": "hǎochù",
+    "pl": "korzyść, zaleta",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "好好",
+    "pinyin": "hǎohǎo",
+    "pl": "dobry, porządny; dobrze, dokładnie",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "好笑",
+    "pinyin": "hǎoxiào",
+    "pl": "zabawny, śmieszny",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "合格",
+    "pinyin": "hégé",
+    "pl": "spełniający wymagania, kwalifikujący się",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "盒子",
+    "pinyin": "hézi",
+    "pl": "pudełko",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "红包",
+    "pinyin": "hóngbāo",
+    "pl": "czerwona koperta (z pieniędzmi)",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "厚",
+    "pinyin": "hòu",
+    "pl": "gruby, gęsty",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "后悔",
+    "pinyin": "hòuhuǐ",
+    "pl": "żałować",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "忽然",
+    "pinyin": "hūrán",
+    "pl": "nagle, niespodziewanie",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "互联网",
+    "pinyin": "hùliánwǎng",
+    "pl": "internet",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "护士",
+    "pinyin": "hùshi",
+    "pl": "pielęgniarka, pielęgniarz",
+    "topic": "hsk4_15"
+  },
+  {
+    "hanzi": "互相",
+    "pinyin": "hùxiāng",
+    "pl": "nawzajem, wzajemnie",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "话剧",
+    "pinyin": "huàjù",
+    "pl": "sztuka teatralna, dramat",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "怀疑",
+    "pinyin": "huáiyí",
+    "pl": "wątpić, podejrzewać",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "坏处",
+    "pinyin": "huàichù",
+    "pl": "wada, szkoda, negatywna strona",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "环保",
+    "pinyin": "huánbǎo",
+    "pl": "ochrona środowiska; ekologiczny",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "换乘",
+    "pinyin": "huànchéng",
+    "pl": "przesiadać się, zmieniać środek transportu",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "回复",
+    "pinyin": "huífù",
+    "pl": "odpowiadać; odpowiedź",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "回信",
+    "pinyin": "huíxìn",
+    "pl": "odpisać na list; list z odpowiedzią",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "回忆",
+    "pinyin": "huíyì",
+    "pl": "wspominać; wspomnienie",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "会员",
+    "pinyin": "huìyuán",
+    "pl": "członek, członkostwo",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "活",
+    "pinyin": "huó",
+    "pl": "żyć; żywy, elastyczny; praca, zajęcie",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "活动",
+    "pinyin": "huódòng",
+    "pl": "poruszać się, ćwiczyć; aktywność, wydarzenie",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "活泼",
+    "pinyin": "huópō",
+    "pl": "żywy, energiczny, pełen życia",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "火",
+    "pinyin": "huǒ",
+    "pl": "ogień; pilny, popularny, gorący",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "货",
+    "pinyin": "huò",
+    "pl": "towar, produkt, pieniądze",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "获得",
+    "pinyin": "huòdé",
+    "pl": "otrzymać, zdobyć",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "获奖",
+    "pinyin": "huòjiǎng",
+    "pl": "zdobyć nagrodę, otrzymać wyróżnienie",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "获取",
+    "pinyin": "huòqǔ",
+    "pl": "uzyskać, zdobyć",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "基本",
+    "pinyin": "jīběn",
+    "pl": "podstawowy; zasadniczo",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "基本上",
+    "pinyin": "jīběnshàng",
+    "pl": "zasadniczo, w zasadzie",
+    "topic": "hsk4_16"
+  },
+  {
+    "hanzi": "基础",
+    "pinyin": "jīchǔ",
+    "pl": "podstawa, fundament",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "激动",
+    "pinyin": "jīdòng",
+    "pl": "podekscytowany, wzruszony; poruszać emocjonalnie",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "积极",
+    "pinyin": "jījí",
+    "pl": "pozytywny, aktywny",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "积累",
+    "pinyin": "jīlěi",
+    "pl": "gromadzić, kumulować",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "及时",
+    "pinyin": "jíshí",
+    "pl": "na czas, terminowy; bezzwłocznie",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "即使",
+    "pinyin": "jíshǐ",
+    "pl": "nawet jeśli",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "既",
+    "pinyin": "jì",
+    "pl": "już; zarówno... jak i...",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "寄",
+    "pinyin": "jì",
+    "pl": "wysyłać (np. pocztą)",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "计划",
+    "pinyin": "jìhuà",
+    "pl": "plan, projekt; planować",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "既然",
+    "pinyin": "jìrán",
+    "pl": "skoro, ponieważ",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "技术",
+    "pinyin": "jìshù",
+    "pl": "technologia, technika",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "继续",
+    "pinyin": "jìxù",
+    "pl": "kontynuować",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "记者",
+    "pinyin": "jìzhě",
+    "pl": "dziennikarz, reporter",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "加班",
+    "pinyin": "jiābān",
+    "pl": "pracować po godzinach, robić nadgodziny",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "家具",
+    "pinyin": "jiājù",
+    "pl": "meble",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "加快",
+    "pinyin": "jiākuài",
+    "pl": "przyspieszać",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "加强",
+    "pinyin": "jiāqiáng",
+    "pl": "wzmacniać, umacniać",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "加入",
+    "pinyin": "jiārù",
+    "pl": "dołączać, dodawać, mieszać",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "加上",
+    "pinyin": "jiāshàng",
+    "pl": "dodać; plus, wraz z",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "家庭",
+    "pinyin": "jiātíng",
+    "pl": "rodzina, gospodarstwo domowe",
+    "topic": "hsk4_17"
+  },
+  {
+    "hanzi": "家乡",
+    "pinyin": "jiāxiāng",
+    "pl": "rodzinne strony, rodzinne miasto",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "加油",
+    "pinyin": "jiāyóu",
+    "pl": "dodać paliwa; dawaj, powodzenia",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "加油站",
+    "pinyin": "jiāyóuzhàn",
+    "pl": "stacja benzynowa",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "家长",
+    "pinyin": "jiāzhǎng",
+    "pl": "rodzic, głowa rodziny",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "假",
+    "pinyin": "jiǎ",
+    "pl": "fałszywy, sztuczny",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "价格",
+    "pinyin": "jiàgé",
+    "pl": "cena",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "价钱",
+    "pinyin": "jiàqián",
+    "pl": "cena",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "假日",
+    "pinyin": "jiàrì",
+    "pl": "święto, dzień wolny, wakacje",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "减",
+    "pinyin": "jiǎn",
+    "pl": "zmniejszać, odejmować",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "减轻",
+    "pinyin": "jiǎnqīng",
+    "pl": "zmniejszać ciężar, łagodzić",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "减少",
+    "pinyin": "jiǎnshǎo",
+    "pl": "zmniejszać, ograniczać",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "健身",
+    "pinyin": "jiànshēn",
+    "pl": "ćwiczyć, dbać o kondycję",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "健身房",
+    "pinyin": "jiànshēnfáng",
+    "pl": "siłownia",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "建议",
+    "pinyin": "jiànyì",
+    "pl": "sugerować, proponować; sugestia, propozycja",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "江",
+    "pinyin": "jiāng",
+    "pl": "rzeka",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "将",
+    "pinyin": "jiāng",
+    "pl": "wprowadzać dopełnienie (konstrukcja 将); będzie, zamierzać",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "将来",
+    "pinyin": "jiānglái",
+    "pl": "przyszłość",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "将要",
+    "pinyin": "jiāngyào",
+    "pl": "zamierzać, mieć zaraz coś zrobić",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "奖",
+    "pinyin": "jiǎng",
+    "pl": "nagroda, wyróżnienie; nagradzać, chwalić",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "奖金",
+    "pinyin": "jiǎngjīn",
+    "pl": "premia, nagroda pieniężna",
+    "topic": "hsk4_18"
+  },
+  {
+    "hanzi": "奖学金",
+    "pinyin": "jiǎngxuéjīn",
+    "pl": "stypendium",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "降",
+    "pinyin": "jiàng",
+    "pl": "spadać, obniżać się, opadać",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "降低",
+    "pinyin": "jiàngdī",
+    "pl": "obniżać, zmniejszać",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "降价",
+    "pinyin": "jiàngjià",
+    "pl": "obniżać cenę, obniżka ceny",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "降落",
+    "pinyin": "jiàngluò",
+    "pl": "lądować, opadać",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "降温",
+    "pinyin": "jiàngwēn",
+    "pl": "ochładzać się, obniżać temperaturę",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "交",
+    "pinyin": "jiāo",
+    "pl": "oddawać, składać; spotykać się; zaprzyjaźniać się",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "骄傲",
+    "pinyin": "jiāo’ào",
+    "pl": "dumny, arogancki; duma, zarozumiałość",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "交警",
+    "pinyin": "jiāojǐng",
+    "pl": "policja drogowa",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "交流",
+    "pinyin": "jiāoliú",
+    "pl": "komunikować się, wymieniać informacje",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "郊区",
+    "pinyin": "jiāoqū",
+    "pl": "przedmieścia, okolice miasta",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "交通",
+    "pinyin": "jiāotōng",
+    "pl": "ruch drogowy, transport",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "教练",
+    "pinyin": "jiàoliàn",
+    "pl": "trener, instruktor",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "教师",
+    "pinyin": "jiàoshī",
+    "pl": "nauczyciel",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "教授",
+    "pinyin": "jiàoshòu",
+    "pl": "profesor",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "教学",
+    "pinyin": "jiàoxué",
+    "pl": "nauczanie, dydaktyka",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "教育",
+    "pinyin": "jiàoyù",
+    "pl": "edukacja; kształcić, wychowywać",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "叫作",
+    "pinyin": "jiàozuò",
+    "pl": "nazywać się, być nazywanym",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "街道",
+    "pinyin": "jiēdào",
+    "pl": "ulica",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "接受",
+    "pinyin": "jiēshòu",
+    "pl": "akceptować, przyjmować",
+    "topic": "hsk4_19"
+  },
+  {
+    "hanzi": "接着",
+    "pinyin": "jiēzhe",
+    "pl": "kontynuować, następować; następnie, potem",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "结果",
+    "pinyin": "jiéguǒ",
+    "pl": "wynik, rezultat; w rezultacie",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "节假日",
+    "pinyin": "jiéjiàrì",
+    "pl": "święta i dni wolne, okres świąteczny",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "节约",
+    "pinyin": "jiéyuē",
+    "pl": "oszczędzać, gospodarować oszczędnie",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "结账",
+    "pinyin": "jiézhàng",
+    "pl": "płacić rachunek, rozliczać konto",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "解释",
+    "pinyin": "jiěshì",
+    "pl": "wyjaśniać, tłumaczyć",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "今后",
+    "pinyin": "jīnhòu",
+    "pl": "od teraz, w przyszłości",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "仅",
+    "pinyin": "jǐn",
+    "pl": "tylko, jedynie",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "尽管",
+    "pinyin": "jǐnguǎn",
+    "pl": "śmiało; chociaż, mimo że",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "仅仅",
+    "pinyin": "jǐnjǐn",
+    "pl": "tylko, zaledwie",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "紧张",
+    "pinyin": "jǐnzhāng",
+    "pl": "zdenerwowany, spięty, napięty",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "进入",
+    "pinyin": "jìnrù",
+    "pl": "wchodzić, uzyskiwać dostęp",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "进行",
+    "pinyin": "jìnxíng",
+    "pl": "przeprowadzać, prowadzić, podejmować",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "禁止",
+    "pinyin": "jìnzhǐ",
+    "pl": "zakazywać, zabraniać",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "精彩",
+    "pinyin": "jīngcǎi",
+    "pl": "wspaniały, znakomity, ekscytujący",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "经济",
+    "pinyin": "jīngjì",
+    "pl": "gospodarka, ekonomia; ekonomiczny, niedrogi",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "京剧",
+    "pinyin": "jīngjù",
+    "pl": "opera pekińska",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "经历",
+    "pinyin": "jīnglì",
+    "pl": "doświadczać, przechodzić przez coś; doświadczenie, historia",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "经验",
+    "pinyin": "jīngyàn",
+    "pl": "doświadczenie",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "警察",
+    "pinyin": "jǐngchá",
+    "pl": "policja, policjant",
+    "topic": "hsk4_20"
+  },
+  {
+    "hanzi": "景点",
+    "pinyin": "jǐngdiǎn",
+    "pl": "atrakcja turystyczna, punkt widokowy",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "景区",
+    "pinyin": "jǐngqū",
+    "pl": "obszar atrakcji turystycznych, rejon widokowy",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "景色",
+    "pinyin": "jǐngsè",
+    "pl": "krajobraz, sceneria, widok",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "竟然",
+    "pinyin": "jìngrán",
+    "pl": "nieoczekiwanie, ku zaskoczeniu",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "竞争",
+    "pinyin": "jìngzhēng",
+    "pl": "konkurować, rywalizować",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "镜子",
+    "pinyin": "jìngzi",
+    "pl": "lustro",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "究竟",
+    "pinyin": "jiūjìng",
+    "pl": "właściwie, tak naprawdę, w końcu; szczegóły sprawy",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "就是",
+    "pinyin": "jiùshì",
+    "pl": "właśnie, dokładnie; tylko; nawet jeśli",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "举",
+    "pinyin": "jǔ",
+    "pl": "podnosić, organizować (wydarzenie), podawać (przykład)",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "举办",
+    "pinyin": "jǔbàn",
+    "pl": "organizować, urządzać (wydarzenie)",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "举例",
+    "pinyin": "jǔlì",
+    "pl": "podawać przykład, ilustrować przykładem",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "举行",
+    "pinyin": "jǔxíng",
+    "pl": "odbywać, przeprowadzać (ceremonię, spotkanie)",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "聚",
+    "pinyin": "jù",
+    "pl": "gromadzić się, zbierać się",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "聚餐",
+    "pinyin": "jùcān",
+    "pl": "jeść wspólnie posiłek",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "聚会",
+    "pinyin": "jùhuì",
+    "pl": "spotykać się, gromadzić; spotkanie, impreza",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "拒绝",
+    "pinyin": "jùjué",
+    "pl": "odmawiać, odrzucać",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "距离",
+    "pinyin": "jùlí",
+    "pl": "być oddalonym od; odległość",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "剧院",
+    "pinyin": "jùyuàn",
+    "pl": "teatr, opera",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "开玩笑",
+    "pinyin": "kāi wánxiào",
+    "pl": "żartować, stroić sobie żarty",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "看法",
+    "pinyin": "kànfǎ",
+    "pl": "opinia, pogląd",
+    "topic": "hsk4_21"
+  },
+  {
+    "hanzi": "烤",
+    "pinyin": "kǎo",
+    "pl": "piec, grillować, opiekać",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "考虑",
+    "pinyin": "kǎolǜ",
+    "pl": "rozważać, zastanawiać się",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "考生",
+    "pinyin": "kǎoshēng",
+    "pl": "zdający egzamin, kandydat na egzaminie",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "棵",
+    "pinyin": "kē",
+    "pl": "klasyfikator drzew i roślin",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "科技",
+    "pinyin": "kējì",
+    "pl": "nauka i technologia",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "科学",
+    "pinyin": "kēxué",
+    "pl": "nauka; naukowy",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "咳",
+    "pinyin": "ké",
+    "pl": "kaszleć",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "咳嗽",
+    "pinyin": "késou",
+    "pl": "kaszleć, kaszel",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "可惜",
+    "pinyin": "kěxī",
+    "pl": "szkoda, niestety",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "克",
+    "pinyin": "kè",
+    "pl": "gram (jednostka masy)",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "课程",
+    "pinyin": "kèchéng",
+    "pl": "kurs, program nauczania",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "客气",
+    "pinyin": "kèqi",
+    "pl": "uprzejmy, grzeczny; być uprzejmym",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "课堂",
+    "pinyin": "kètáng",
+    "pl": "sala lekcyjna, zajęcia",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "客厅",
+    "pinyin": "kètīng",
+    "pl": "salon, pokój dzienny",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "肯定",
+    "pinyin": "kěndìng",
+    "pl": "być pewnym, potwierdzać; pewny, pozytywny; z pewnością",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "空",
+    "pinyin": "kōng",
+    "pl": "pusty, wolny; na próżno",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "空气",
+    "pinyin": "kōngqì",
+    "pl": "powietrze, atmosfera",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "恐怕",
+    "pinyin": "kǒngpà",
+    "pl": "obawiać się; chyba, być może",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "空",
+    "pinyin": "kòng",
+    "pl": "zwalniać miejsce, znaleźć czas; wolny, niezajęty; wolny czas, pusta przestrzeń",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "口语",
+    "pinyin": "kǒuyǔ",
+    "pl": "język mówiony, mowa potoczna",
+    "topic": "hsk4_22"
+  },
+  {
+    "hanzi": "苦",
+    "pinyin": "kǔ",
+    "pl": "gorzki",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "快餐",
+    "pinyin": "kuàicān",
+    "pl": "fast food, szybki posiłek",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "快递",
+    "pinyin": "kuàidì",
+    "pl": "przesyłka kurierska, ekspresowa dostawa",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "快速",
+    "pinyin": "kuàisù",
+    "pl": "szybki, błyskawiczny",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "困",
+    "pinyin": "kùn",
+    "pl": "senny, zmęczony; uwięzić, zamknąć",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "困难",
+    "pinyin": "kùnnan",
+    "pl": "trudny; trudność, problem",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "拉",
+    "pinyin": "lā",
+    "pl": "ciągnąć, pociągać",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "垃圾",
+    "pinyin": "lājī",
+    "pl": "śmieci, odpadki",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "辣",
+    "pinyin": "là",
+    "pl": "ostry (w smaku)",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "来不及",
+    "pinyin": "láibují",
+    "pl": "nie zdążyć, być za późno",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "来得及",
+    "pinyin": "láidejí",
+    "pl": "zdążyć, mieć jeszcze czas",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "懒",
+    "pinyin": "lǎn",
+    "pl": "leniwy, gnuśny",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "浪费",
+    "pinyin": "làngfèi",
+    "pl": "marnować, trwonić",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "浪漫",
+    "pinyin": "làngmàn",
+    "pl": "romantyczny, romantyzm",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "老虎",
+    "pinyin": "lǎohǔ",
+    "pl": "tygrys",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "老家",
+    "pinyin": "lǎojiā",
+    "pl": "rodzinne strony, rodzinny dom",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "老年",
+    "pinyin": "lǎonián",
+    "pl": "starość, podeszły wiek",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "老是",
+    "pinyin": "lǎoshì",
+    "pl": "ciągle, nieustannie",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "冷静",
+    "pinyin": "lěngjìng",
+    "pl": "spokojny, opanowany",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "理发",
+    "pinyin": "lǐfà",
+    "pl": "strzyc włosy, iść do fryzjera",
+    "topic": "hsk4_23"
+  },
+  {
+    "hanzi": "理解",
+    "pinyin": "lǐjiě",
+    "pl": "rozumieć, pojmować",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "礼貌",
+    "pinyin": "lǐmào",
+    "pl": "uprzejmość, dobre maniery; uprzejmy",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "理想",
+    "pinyin": "lǐxiǎng",
+    "pl": "ideał, marzenie; idealny",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "厉害",
+    "pinyin": "lìhai",
+    "pl": "poważny, groźny; imponujący, świetny",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "力气",
+    "pinyin": "lìqi",
+    "pl": "siła fizyczna",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "例如",
+    "pinyin": "lìrú",
+    "pl": "na przykład, przykładowo",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "例子",
+    "pinyin": "lìzi",
+    "pl": "przykład",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "俩",
+    "pinyin": "liǎ",
+    "pl": "dwoje, oboje",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "连",
+    "pinyin": "lián",
+    "pl": "łączyć; nawet, włącznie z",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "联系",
+    "pinyin": "liánxì",
+    "pl": "kontaktować się, łączyć",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "凉",
+    "pinyin": "liáng",
+    "pl": "chłodny, zimny",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "量",
+    "pinyin": "liáng",
+    "pl": "mierzyć, ważyć",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "pl": "klasyfikator pojazdów, zwierząt itp.",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "亮",
+    "pinyin": "liàng",
+    "pl": "jasny, świetlisty; świecić, rozjaśniać",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "列",
+    "pinyin": "liè",
+    "pl": "ustawiać w rzędzie, wyliczać; rząd, kolumna",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "零下",
+    "pinyin": "língxià",
+    "pl": "poniżej zera",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "零花钱",
+    "pinyin": "línghuāqián",
+    "pl": "kieszonkowe",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "零钱",
+    "pinyin": "língqián",
+    "pl": "drobne, reszta pieniędzy",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "零食",
+    "pinyin": "língshí",
+    "pl": "przekąski",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "另",
+    "pinyin": "lìng",
+    "pl": "inny, dodatkowy; osobno",
+    "topic": "hsk4_24"
+  },
+  {
+    "hanzi": "另外",
+    "pinyin": "lìngwài",
+    "pl": "inny, kolejny; poza tym, dodatkowo",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "留",
+    "pinyin": "liú",
+    "pl": "zostać, pozostawać, zachować",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "流",
+    "pinyin": "liú",
+    "pl": "płynąć, przepływać",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "流利",
+    "pinyin": "liúlì",
+    "pl": "płynny (np. język), biegły",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "留下",
+    "pinyin": "liúxia",
+    "pl": "zostawić, pozostawić",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "流行",
+    "pinyin": "liúxíng",
+    "pl": "być popularnym, być modnym; rozpowszechniać się",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "路过",
+    "pinyin": "lùguò",
+    "pl": "minąć, przechodzić obok",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "旅馆",
+    "pinyin": "lǚguǎn",
+    "pl": "hotel, zajazd",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "旅客",
+    "pinyin": "lǚkè",
+    "pl": "podróżny, pasażer",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "旅行",
+    "pinyin": "lǚxíng",
+    "pl": "podróżować, podróż",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "律师",
+    "pinyin": "lǜshī",
+    "pl": "prawnik, adwokat",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "乱",
+    "pinyin": "luàn",
+    "pl": "bałaganiarski, chaotyczny; bezładnie, nierozważnie",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "落",
+    "pinyin": "luò",
+    "pl": "spadać, opadać, lądować",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "麻烦",
+    "pinyin": "máfan",
+    "pl": "kłopotliwy, uciążliwy; kłopotać, przeszkadzać; kłopot",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "馒头",
+    "pinyin": "mántou",
+    "pl": "chińska bułeczka gotowana na parze",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "满",
+    "pinyin": "mǎn",
+    "pl": "pełny; napełniać",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "毛巾",
+    "pinyin": "máojīn",
+    "pl": "ręcznik",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "毛衣",
+    "pinyin": "máoyī",
+    "pl": "sweter",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "帽子",
+    "pinyin": "màozi",
+    "pl": "czapka, kapelusz",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "美",
+    "pinyin": "měi",
+    "pl": "piękny, ładny",
+    "topic": "hsk4_25"
+  },
+  {
+    "hanzi": "美好",
+    "pinyin": "měihǎo",
+    "pl": "piękny, wspaniały",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "美景",
+    "pinyin": "měijǐng",
+    "pl": "piękny krajobraz, piękny widok",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "美丽",
+    "pinyin": "měilì",
+    "pl": "piękny, śliczny",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "美食",
+    "pinyin": "měishí",
+    "pl": "pyszne jedzenie, kuchnia",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "梦",
+    "pinyin": "mèng",
+    "pl": "sen; śnić",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "梦想",
+    "pinyin": "mèngxiǎng",
+    "pl": "marzyć; marzenie",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "密码",
+    "pinyin": "mìmǎ",
+    "pl": "hasło, PIN",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "免费",
+    "pinyin": "miǎnfèi",
+    "pl": "bezpłatny, darmowy",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "面对",
+    "pinyin": "miànduì",
+    "pl": "stawić czoła, zmierzyć się z",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "面试",
+    "pinyin": "miànshì",
+    "pl": "rozmowa kwalifikacyjna; przeprowadzać rozmowę",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "秒",
+    "pinyin": "miǎo",
+    "pl": "sekunda",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "民族",
+    "pinyin": "mínzú",
+    "pl": "grupa etniczna, narodowość",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "末",
+    "pinyin": "mò",
+    "pl": "koniec, ostatni",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "母女",
+    "pinyin": "mǔnǚ",
+    "pl": "matka i córka",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "母亲",
+    "pinyin": "mǔqīn",
+    "pl": "matka",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "母子",
+    "pinyin": "mǔzǐ",
+    "pl": "matka i syn",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "目标",
+    "pinyin": "mùbiāo",
+    "pl": "cel, zadanie",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "目的",
+    "pinyin": "mùdì",
+    "pl": "cel, zamiar",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "目的地",
+    "pinyin": "mùdìdì",
+    "pl": "miejsce docelowe, cel podróży",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "目前",
+    "pinyin": "mùqián",
+    "pl": "obecnie, w tej chwili",
+    "topic": "hsk4_26"
+  },
+  {
+    "hanzi": "耐心",
+    "pinyin": "nàixīn",
+    "pl": "cierpliwy; cierpliwość",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "南部",
+    "pinyin": "nánbù",
+    "pl": "południowa część, południe",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "难道",
+    "pinyin": "nándào",
+    "pl": "czyżby...? (partykuła pytająca)",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "男士",
+    "pinyin": "nánshì",
+    "pl": "mężczyzna, dżentelmen",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "难受",
+    "pinyin": "nánshòu",
+    "pl": "źle się czuć, odczuwać dyskomfort",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "难忘",
+    "pinyin": "nánwàng",
+    "pl": "niezapomniany, trudny do zapomnienia",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "男性",
+    "pinyin": "nánxìng",
+    "pl": "mężczyzna; męski",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "内",
+    "pinyin": "nèi",
+    "pl": "wewnątrz, w obrębie",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "内容",
+    "pinyin": "nèiróng",
+    "pl": "treść, zawartość",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "内心",
+    "pinyin": "nèixīn",
+    "pl": "serce, wnętrze człowieka",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "能否",
+    "pinyin": "néng fǒu",
+    "pl": "czy można, czy jest możliwe",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "能够",
+    "pinyin": "nénggòu",
+    "pl": "móc, być w stanie",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "能力",
+    "pinyin": "nénglì",
+    "pl": "zdolność, umiejętność, możliwości",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "嗯",
+    "pinyin": "ǹg",
+    "pl": "mhm, eee (odgłos potwierdzenia lub namysłu)",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "年底",
+    "pinyin": "niándǐ",
+    "pl": "koniec roku",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "年龄",
+    "pinyin": "niánlíng",
+    "pl": "wiek",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "农村",
+    "pinyin": "nóngcūn",
+    "pl": "wieś, tereny wiejskie",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "弄",
+    "pinyin": "nòng",
+    "pl": "robić, załatwiać, majstrować przy czymś",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "女性",
+    "pinyin": "nǚxìng",
+    "pl": "kobieta; żeński",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "暖和",
+    "pinyin": "nuǎnhuo",
+    "pl": "ciepły; ogrzewać się",
+    "topic": "hsk4_27"
+  },
+  {
+    "hanzi": "偶尔",
+    "pinyin": "ǒu’ěr",
+    "pl": "czasami, od czasu do czasu; sporadyczny",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "拍",
+    "pinyin": "pāi",
+    "pl": "klepać, klaskać, robić zdjęcie; rytm",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "排",
+    "pinyin": "pái",
+    "pl": "ustawiać w kolejce; rząd, linia; klasyfikator rzędów",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "牌",
+    "pinyin": "pái",
+    "pl": "karta, marka, tabliczka, szyld",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "排队",
+    "pinyin": "páiduì",
+    "pl": "ustawiać się w kolejce, stać w kolejce",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "排球",
+    "pinyin": "páiqiú",
+    "pl": "siatkówka",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "牌子",
+    "pinyin": "páizi",
+    "pl": "marka, szyld, etykieta",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "判断",
+    "pinyin": "pànduàn",
+    "pl": "osądzać, oceniać, rozstrzygać",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "陪",
+    "pinyin": "péi",
+    "pl": "towarzyszyć komuś",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "批评",
+    "pinyin": "pīpíng",
+    "pl": "krytykować, krytyka",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "皮肤",
+    "pinyin": "pífū",
+    "pl": "skóra",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "脾气",
+    "pinyin": "píqi",
+    "pl": "temperament, usposobienie",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "皮鞋",
+    "pinyin": "píxié",
+    "pl": "skórzane buty",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "篇",
+    "pinyin": "piān",
+    "pl": "klasyfikator esejów, artykułów i tekstów",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "片",
+    "pinyin": "piàn",
+    "pl": "kawałek, plaster, obszar; klasyfikator płaskich przedmiotów",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "乒乓球",
+    "pinyin": "pīngpāngqiú",
+    "pl": "tenis stołowy, ping-pong",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "平常",
+    "pinyin": "píngcháng",
+    "pl": "zwykły, normalny; zwykle",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "破",
+    "pinyin": "pò",
+    "pl": "zepsuty, uszkodzony; niszczyć, psuć",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "葡萄",
+    "pinyin": "pútao",
+    "pl": "winogrono",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "葡萄酒",
+    "pinyin": "pútaojiǔ",
+    "pl": "wino gronowe",
+    "topic": "hsk4_28"
+  },
+  {
+    "hanzi": "普遍",
+    "pinyin": "pǔbiàn",
+    "pl": "powszechny, rozpowszechniony",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "普通",
+    "pinyin": "pǔtōng",
+    "pl": "zwykły, przeciętny",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "普通话",
+    "pinyin": "pǔtōnghuà",
+    "pl": "język mandaryński, standardowy chiński",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "期",
+    "pinyin": "qī",
+    "pl": "okres, etap; klasyfikator numerów wydań i semestrów",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "期末",
+    "pinyin": "qīmò",
+    "pl": "koniec semestru",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "期中",
+    "pinyin": "qīzhōng",
+    "pl": "środek semestru, okres śródsemestralny",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "其次",
+    "pinyin": "qícì",
+    "pl": "następnie, po drugie",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "其中",
+    "pinyin": "qízhōng",
+    "pl": "wśród nich, wewnątrz",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "起到",
+    "pinyin": "qǐdào",
+    "pl": "odgrywać rolę, pełnić funkcję",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "气",
+    "pinyin": "qì",
+    "pl": "powietrze, gaz, oddech; złościć",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "气候",
+    "pinyin": "qìhòu",
+    "pl": "klimat",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "汽水",
+    "pinyin": "qìshuǐ",
+    "pl": "napój gazowany, oranżada",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "气温",
+    "pinyin": "qìwēn",
+    "pl": "temperatura powietrza",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "千克",
+    "pinyin": "qiānkè",
+    "pl": "kilogram",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "千万",
+    "pinyin": "qiānwàn",
+    "pl": "dziesięć milionów; koniecznie, absolutnie",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "签证",
+    "pinyin": "qiānzhèng",
+    "pl": "wiza; wydawać wizę",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "前方",
+    "pinyin": "qiánfāng",
+    "pl": "przód, przednia część",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "前后",
+    "pinyin": "qiánhòu",
+    "pl": "przód i tył; około, mniej więcej",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "强",
+    "pinyin": "qiáng",
+    "pl": "silny, potężny",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "敲",
+    "pinyin": "qiāo",
+    "pl": "pukać, stukać, uderzać",
+    "topic": "hsk4_29"
+  },
+  {
+    "hanzi": "桥",
+    "pinyin": "qiáo",
+    "pl": "most",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "巧",
+    "pinyin": "qiǎo",
+    "pl": "zręczny, sprytny, pomysłowy",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "巧克力",
+    "pinyin": "qiǎokèlì",
+    "pl": "czekolada",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "亲戚",
+    "pinyin": "qīnqi",
+    "pl": "krewny, krewni",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "琴",
+    "pinyin": "qín",
+    "pl": "instrument muzyczny, np. pianino",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "轻",
+    "pinyin": "qīng",
+    "pl": "lekki, nieciężki; łagodny, łatwy",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "青年",
+    "pinyin": "qīngnián",
+    "pl": "młodzież, młodzi ludzie",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "轻松",
+    "pinyin": "qīngsōng",
+    "pl": "zrelaksowany, lekki, łatwy",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "情况",
+    "pinyin": "qíngkuàng",
+    "pl": "sytuacja, okoliczności",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "庆祝",
+    "pinyin": "qìngzhù",
+    "pl": "świętować, obchodzić",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "球队",
+    "pinyin": "qiúduì",
+    "pl": "drużyna sportowa",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "球迷",
+    "pinyin": "qiúmí",
+    "pl": "kibic, fan sportu",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "区",
+    "pinyin": "qū",
+    "pl": "dzielnica, obszar, region",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "区别",
+    "pinyin": "qūbié",
+    "pl": "różnica; odróżniać",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "取",
+    "pinyin": "qǔ",
+    "pl": "brać, otrzymywać, zdobywać",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "取得",
+    "pinyin": "qǔdé",
+    "pl": "uzyskiwać, osiągać",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "取消",
+    "pinyin": "qǔxiāo",
+    "pl": "anulować, odwoływać",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "全",
+    "pinyin": "quán",
+    "pl": "cały, kompletny; całkowicie",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "全部",
+    "pinyin": "quánbù",
+    "pl": "całość, wszystko",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "全都",
+    "pinyin": "quándōu",
+    "pl": "wszyscy, wszystko, w całości",
+    "topic": "hsk4_30"
+  },
+  {
+    "hanzi": "全球",
+    "pinyin": "quánqiú",
+    "pl": "cały świat, globalny",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "全身",
+    "pinyin": "quánshēn",
+    "pl": "całe ciało",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "缺",
+    "pinyin": "quē",
+    "pl": "brakować, nie mieć",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "缺点",
+    "pinyin": "quēdiǎn",
+    "pl": "wada, niedociągnięcie",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "缺少",
+    "pinyin": "quēshǎo",
+    "pl": "brakować, mieć niedobór",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "却",
+    "pinyin": "què",
+    "pl": "jednak, mimo to",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "确实",
+    "pinyin": "quèshí",
+    "pl": "rzeczywiście, naprawdę",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "然而",
+    "pinyin": "rán’ér",
+    "pl": "jednak, jednakże",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "热闹",
+    "pinyin": "rènao",
+    "pl": "ruchliwy, gwarno; ożywiać; gwarna atmosfera",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "人生",
+    "pinyin": "rénshēng",
+    "pl": "życie",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "人数",
+    "pinyin": "rénshù",
+    "pl": "liczba osób",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "人员",
+    "pinyin": "rényuán",
+    "pl": "personel, pracownicy",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "任何",
+    "pinyin": "rènhé",
+    "pl": "jakikolwiek, dowolny",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "任务",
+    "pinyin": "rènwu",
+    "pl": "zadanie, misja, obowiązek",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "扔",
+    "pinyin": "rēng",
+    "pl": "rzucać, wyrzucać",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "仍",
+    "pinyin": "réng",
+    "pl": "nadal, wciąż",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "仍然",
+    "pinyin": "réngrán",
+    "pl": "nadal, wciąż",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "日常",
+    "pinyin": "rìcháng",
+    "pl": "codzienny, na co dzień",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "日记",
+    "pinyin": "rìjì",
+    "pl": "pamiętnik, dziennik",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "日期",
+    "pinyin": "rìqī",
+    "pl": "data",
+    "topic": "hsk4_31"
+  },
+  {
+    "hanzi": "日子",
+    "pinyin": "rìzi",
+    "pl": "dzień, życie, czas",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "入",
+    "pinyin": "rù",
+    "pl": "wchodzić, wejść",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "入口",
+    "pinyin": "rùkǒu",
+    "pl": "wejście",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "入学",
+    "pinyin": "rùxué",
+    "pl": "rozpocząć naukę, zapisać się do szkoły",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "入住",
+    "pinyin": "rùzhù",
+    "pl": "zameldować się, wprowadzić się",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "散步",
+    "pinyin": "sànbù",
+    "pl": "spacerować, spacer",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "扫码",
+    "pinyin": "sǎomǎ",
+    "pl": "skanować kod",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "森林",
+    "pinyin": "sēnlín",
+    "pl": "las",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "商量",
+    "pinyin": "shāngliang",
+    "pl": "omawiać, konsultować",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "商品",
+    "pinyin": "shāngpǐn",
+    "pl": "produkt, towar",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "伤心",
+    "pinyin": "shāngxīn",
+    "pl": "smutny, załamany",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "上门",
+    "pinyin": "shàngmén",
+    "pl": "odwiedzać kogoś w domu, przychodzić do domu",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "稍",
+    "pinyin": "shāo",
+    "pl": "trochę, nieco",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "稍微",
+    "pinyin": "shāowēi",
+    "pl": "trochę, nieco",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "少见",
+    "pinyin": "shǎojiàn",
+    "pl": "rzadki, niespotykany",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "少量",
+    "pinyin": "shǎoliàng",
+    "pl": "mała ilość, niewiele",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "少数",
+    "pinyin": "shǎoshù",
+    "pl": "mniejszość, niewielka liczba",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "少年",
+    "pinyin": "shàonián",
+    "pl": "młodzieniec, nastolatek, młodzież",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "社会",
+    "pinyin": "shèhuì",
+    "pl": "społeczeństwo, społeczność",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "摄氏度",
+    "pinyin": "shèshìdù",
+    "pl": "stopień Celsjusza",
+    "topic": "hsk4_32"
+  },
+  {
+    "hanzi": "身",
+    "pinyin": "shēn",
+    "pl": "ciało, własna osoba; klasyfikator ubrań",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "深",
+    "pinyin": "shēn",
+    "pl": "głęboki, głęboki w znaczeniu abstrakcyjnym; głęboko, późno",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "身份证",
+    "pinyin": "shēnfènzhèng",
+    "pl": "dowód osobisty, dokument tożsamości",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "申请",
+    "pinyin": "shēnqǐng",
+    "pl": "wnioskować, składać podanie",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "甚至",
+    "pinyin": "shènzhì",
+    "pl": "nawet, aż",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "生",
+    "pinyin": "shēng",
+    "pl": "rodzić, produkować, rosnąć",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "生",
+    "pinyin": "shēng",
+    "pl": "surowy, nieugotowany, niedojrzały; bardzo, niezwykle",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "生命",
+    "pinyin": "shēngmìng",
+    "pl": "życie",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "生意",
+    "pinyin": "shēngyi",
+    "pl": "biznes, interes, handel",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "省",
+    "pinyin": "shěng",
+    "pl": "prowincja",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "剩",
+    "pinyin": "shèng",
+    "pl": "pozostawać, zostawać",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "失败",
+    "pinyin": "shībài",
+    "pl": "ponosić porażkę; nieudany, przegrany",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "师傅",
+    "pinyin": "shīfu",
+    "pl": "mistrz, fachowiec; grzeczny zwrot do rzemieślnika",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "失去",
+    "pinyin": "shīqù",
+    "pl": "stracić, utracić",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "师生",
+    "pinyin": "shīshēng",
+    "pl": "nauczyciele i uczniowie",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "失望",
+    "pinyin": "shīwàng",
+    "pl": "być rozczarowanym, stracić nadzieję; rozczarowany",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "十分",
+    "pinyin": "shífēn",
+    "pl": "bardzo, niezwykle, całkowicie",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "实际",
+    "pinyin": "shíjì",
+    "pl": "rzeczywistość; rzeczywisty, praktyczny",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "时间表",
+    "pinyin": "shíjiānbiǎo",
+    "pl": "rozkład, harmonogram",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "实际上",
+    "pinyin": "shíjìshàng",
+    "pl": "w rzeczywistości, tak naprawdę",
+    "topic": "hsk4_33"
+  },
+  {
+    "hanzi": "食品",
+    "pinyin": "shípǐn",
+    "pl": "żywność, produkty spożywcze",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "食堂",
+    "pinyin": "shítáng",
+    "pl": "stołówka, kantyna",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "食物",
+    "pinyin": "shíwù",
+    "pl": "jedzenie, żywność",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "实在",
+    "pinyin": "shízài",
+    "pl": "uczciwy, godny zaufania; naprawdę, istotnie",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "十字路口",
+    "pinyin": "shízì lùkǒu",
+    "pl": "skrzyżowanie",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "使",
+    "pinyin": "shǐ",
+    "pl": "sprawiać, powodować, używać",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "使馆",
+    "pinyin": "shǐguǎn",
+    "pl": "ambasada",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "使用",
+    "pinyin": "shǐyòng",
+    "pl": "używać, stosować",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "市场",
+    "pinyin": "shìchǎng",
+    "pl": "rynek, targowisko",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "是否",
+    "pinyin": "shìfǒu",
+    "pl": "czy, czy też nie",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "适合",
+    "pinyin": "shìhé",
+    "pl": "pasować, odpowiadać, być odpowiednim",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "世纪",
+    "pinyin": "shìjì",
+    "pl": "wiek, stulecie",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "视频",
+    "pinyin": "shìpín",
+    "pl": "wideo, klip wideo",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "市区",
+    "pinyin": "shìqū",
+    "pl": "centrum miasta, obszar miejski",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "试题",
+    "pinyin": "shìtí",
+    "pl": "pytania egzaminacyjne, arkusz egzaminacyjny",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "适应",
+    "pinyin": "shìyìng",
+    "pl": "przystosowywać się, adaptować",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "收费",
+    "pinyin": "shōufèi",
+    "pl": "pobierać opłatę, przyjmować płatność",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "收入",
+    "pinyin": "shōurù",
+    "pl": "otrzymywać, przyjmować; dochód, przychód",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "收拾",
+    "pinyin": "shōushi",
+    "pl": "porządkować, sprzątać, pakować",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "收听",
+    "pinyin": "shōutīng",
+    "pl": "słuchać audycji, nastawiać odbiornik",
+    "topic": "hsk4_34"
+  },
+  {
+    "hanzi": "首",
+    "pinyin": "shǒu",
+    "pl": "klasyfikator piosenek, wierszy itp.",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "首都",
+    "pinyin": "shǒudū",
+    "pl": "stolica",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "首先",
+    "pinyin": "shǒuxiān",
+    "pl": "najpierw, po pierwsze; przede wszystkim",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "受不了",
+    "pinyin": "shòubuliǎo",
+    "pl": "nie móc znieść, nie wytrzymywać",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "售票员",
+    "pinyin": "shòupiàoyuán",
+    "pl": "kasjer biletowy, konduktor",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "受伤",
+    "pinyin": "shòushāng",
+    "pl": "zostać rannym, doznać obrażeń",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "输",
+    "pinyin": "shū",
+    "pl": "przegrywać, ponosić porażkę; transportować",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "熟",
+    "pinyin": "shú/shóu",
+    "pl": "dojrzały, ugotowany, dobrze znany",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "熟悉",
+    "pinyin": "shúxi",
+    "pl": "znać dobrze, być zaznajomionym",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "暑假",
+    "pinyin": "shǔjià",
+    "pl": "wakacje letnie",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "数",
+    "pinyin": "shù",
+    "pl": "liczba, cyfra; kilka, parę",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "数量",
+    "pinyin": "shùliàng",
+    "pl": "ilość, liczba",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "树林",
+    "pinyin": "shùlín",
+    "pl": "las, zagajnik",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "数字",
+    "pinyin": "shùzì",
+    "pl": "cyfra, liczba",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "帅",
+    "pinyin": "shuài",
+    "pl": "przystojny, atrakcyjny",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "顺便",
+    "pinyin": "shùnbiàn",
+    "pl": "przy okazji, po drodze",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "顺利",
+    "pinyin": "shùnlì",
+    "pl": "pomyślny, bez problemów",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "顺序",
+    "pinyin": "shùnxù",
+    "pl": "kolejność, porządek",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "说法",
+    "pinyin": "shuōfǎ",
+    "pl": "sposób wyrażenia, wersja, stwierdzenie",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "说明",
+    "pinyin": "shuōmíng",
+    "pl": "wyjaśniać, objaśniać; wyjaśnienie, instrukcja",
+    "topic": "hsk4_35"
+  },
+  {
+    "hanzi": "说明书",
+    "pinyin": "shuōmíngshū",
+    "pl": "instrukcja obsługi, podręcznik użytkownika",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "硕士",
+    "pinyin": "shuòshì",
+    "pl": "magister, tytuł magistra",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "死",
+    "pinyin": "sǐ",
+    "pl": "umrzeć, martwy; skrajnie, niezwykle",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "速度",
+    "pinyin": "sùdù",
+    "pl": "prędkość, szybkość",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "塑料",
+    "pinyin": "sùliào",
+    "pl": "plastik, tworzywo sztuczne",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "酸",
+    "pinyin": "suān",
+    "pl": "kwaśny",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "酸奶",
+    "pinyin": "suānnǎi",
+    "pl": "jogurt",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "算",
+    "pinyin": "suàn",
+    "pl": "obliczać, liczyć; uważać za, w końcu",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "随便",
+    "pinyin": "suíbiàn",
+    "pl": "robić, co się chce; swobodny, nieformalny; nieważne",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "随着",
+    "pinyin": "suízhe",
+    "pl": "wraz z, w miarę jak, zgodnie z",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "孙女",
+    "pinyin": "sūnnǚ",
+    "pl": "wnuczka",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "孙子",
+    "pinyin": "sūnzi",
+    "pl": "wnuk",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "所有",
+    "pinyin": "suǒyǒu",
+    "pl": "wszystek, cały; posiadać; posiadłości",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "台",
+    "pinyin": "tái",
+    "pl": "klasyfikator maszyn i pojazdów; platforma, scena",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "抬",
+    "pinyin": "tái",
+    "pl": "podnosić, unosić",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "抬头",
+    "pinyin": "táitóu",
+    "pl": "podnosić głowę, patrzeć w górę",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "态度",
+    "pinyin": "tàidù",
+    "pl": "nastawienie, postawa, sposób zachowania",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "弹",
+    "pinyin": "tán",
+    "pl": "grać (na instrumencie); sprężynować",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "谈",
+    "pinyin": "tán",
+    "pl": "rozmawiać, dyskutować",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "汤",
+    "pinyin": "tāng",
+    "pl": "zupa",
+    "topic": "hsk4_36"
+  },
+  {
+    "hanzi": "躺",
+    "pinyin": "tǎng",
+    "pl": "leżeć, położyć się",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "趟",
+    "pinyin": "tàng",
+    "pl": "klasyfikator podróży, kursów, wypraw",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "讨论",
+    "pinyin": "tǎolùn",
+    "pl": "dyskutować, omawiać",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "讨厌",
+    "pinyin": "tǎoyàn",
+    "pl": "irytujący, odrażający; nie lubić, nie znosić",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "特点",
+    "pinyin": "tèdiǎn",
+    "pl": "cecha charakterystyczna, właściwość",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "提",
+    "pinyin": "tí",
+    "pl": "nosić, podnosić, wspominać, poruszać temat",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "提出",
+    "pinyin": "tíchū",
+    "pl": "przedstawiać, wysuwać (propozycję), zgłaszać",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "提到",
+    "pinyin": "tídào",
+    "pl": "wspominać, odnosić się do",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "提供",
+    "pinyin": "tígōng",
+    "pl": "dostarczać, zapewniać, oferować",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "提前",
+    "pinyin": "tíqián",
+    "pl": "przyspieszać, przesuwać na wcześniejszy termin",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "提醒",
+    "pinyin": "tíxǐng",
+    "pl": "przypominać, zwracać uwagę",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "体检",
+    "pinyin": "tǐjiǎn",
+    "pl": "przechodzić badanie lekarskie",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "体温",
+    "pinyin": "tǐwēn",
+    "pl": "temperatura ciała",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "体重",
+    "pinyin": "tǐzhòng",
+    "pl": "masa ciała, waga",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "填写",
+    "pinyin": "tiánxiě",
+    "pl": "wypełniać (formularz)",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "条件",
+    "pinyin": "tiáojiàn",
+    "pl": "warunek, wymaganie, warunki",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "听力",
+    "pinyin": "tīnglì",
+    "pl": "rozumienie ze słuchu, słuch",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "听众",
+    "pinyin": "tīngzhòng",
+    "pl": "słuchacze, publiczność",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "停",
+    "pinyin": "tíng",
+    "pl": "zatrzymywać się, stawać",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "停车",
+    "pinyin": "tíngchē",
+    "pl": "parkować, zatrzymywać pojazd",
+    "topic": "hsk4_37"
+  },
+  {
+    "hanzi": "停车场",
+    "pinyin": "tíngchēchǎng",
+    "pl": "parking",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "停止",
+    "pinyin": "tíngzhǐ",
+    "pl": "zatrzymywać, przerywać",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "通",
+    "pinyin": "tōng",
+    "pl": "przechodzić, być otwartym, łączyć; klasyfikator kompletnych zestawów",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "通过",
+    "pinyin": "tōngguò",
+    "pl": "przechodzić przez; za pomocą, poprzez",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "通知",
+    "pinyin": "tōngzhī",
+    "pl": "powiadamiać, informować; powiadomienie",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "童年",
+    "pinyin": "tóngnián",
+    "pl": "dzieciństwo",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "同时",
+    "pinyin": "tóngshí",
+    "pl": "jednocześnie, w tym samym czasie; ponadto",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "同样",
+    "pinyin": "tóngyàng",
+    "pl": "taki sam, podobny",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "桶",
+    "pinyin": "tǒng",
+    "pl": "wiadro, beczka",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "痛",
+    "pinyin": "tòng",
+    "pl": "bolesny, obolały; bardzo, dotkliwie",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "头痛",
+    "pinyin": "tóutòng",
+    "pl": "ból głowy, mieć ból głowy",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "图",
+    "pinyin": "tú",
+    "pl": "obraz, rysunek, diagram; planować, knuć",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "图片",
+    "pinyin": "túpiàn",
+    "pl": "obraz, ilustracja, fotografia",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "土",
+    "pinyin": "tǔ",
+    "pl": "ziemia, gleba, grunt; swojski, nieokrzesany",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "推",
+    "pinyin": "tuī",
+    "pl": "pchać, przesuwać",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "推迟",
+    "pinyin": "tuīchí",
+    "pl": "odkładać, opóźniać",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "推出",
+    "pinyin": "tuīchū",
+    "pl": "wprowadzać na rynek, wypuszczać, prezentować",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "脱",
+    "pinyin": "tuō",
+    "pl": "zdejmować, ściągać",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "袜子",
+    "pinyin": "wàzi",
+    "pl": "skarpetki",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "外出",
+    "pinyin": "wàichū",
+    "pl": "wychodzić, opuszczać dom",
+    "topic": "hsk4_38"
+  },
+  {
+    "hanzi": "外套",
+    "pinyin": "wàitào",
+    "pl": "płaszcz, kurtka",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "完全",
+    "pinyin": "wánquán",
+    "pl": "całkowity, kompletny; całkowicie, absolutnie",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "晚安",
+    "pinyin": "wǎn’ān",
+    "pl": "dobranoc",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "晚餐",
+    "pinyin": "wǎncān",
+    "pl": "kolacja",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "网购",
+    "pinyin": "wǎnggòu",
+    "pl": "robić zakupy przez internet",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "往往",
+    "pinyin": "wǎngwǎng",
+    "pl": "często, zazwyczaj",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "网页",
+    "pinyin": "wǎngyè",
+    "pl": "strona internetowa",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "网友",
+    "pinyin": "wǎngyǒu",
+    "pl": "internauta, znajomy z internetu",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "网址",
+    "pinyin": "wǎngzhǐ",
+    "pl": "adres strony internetowej, URL",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "危险",
+    "pinyin": "wēixiǎn",
+    "pl": "niebezpieczny; niebezpieczeństwo",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "为",
+    "pinyin": "wéi",
+    "pl": "robić, działać, pełnić funkcję",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "味",
+    "pinyin": "wèi",
+    "pl": "smak, aromat",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "味道",
+    "pinyin": "wèidào",
+    "pl": "smak, aromat",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "卫生",
+    "pinyin": "wèishēng",
+    "pl": "higiena; higieniczny, czysty",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "温度",
+    "pinyin": "wēndù",
+    "pl": "temperatura",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "闻",
+    "pinyin": "wén",
+    "pl": "wąchać, wyczuwać zapach",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "文件",
+    "pinyin": "wénjiàn",
+    "pl": "dokument, plik",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "文章",
+    "pinyin": "wénzhāng",
+    "pl": "artykuł, esej",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "文字",
+    "pinyin": "wénzì",
+    "pl": "pismo, znaki pisane",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "污染",
+    "pinyin": "wūrǎn",
+    "pl": "zanieczyszczać; zanieczyszczony",
+    "topic": "hsk4_39"
+  },
+  {
+    "hanzi": "无",
+    "pinyin": "wú",
+    "pl": "nie mieć, brakować",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "无法",
+    "pinyin": "wúfǎ",
+    "pl": "nie móc, nie być w stanie",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "无聊",
+    "pinyin": "wúliáo",
+    "pl": "nudny, nudzić się",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "无论",
+    "pinyin": "wúlùn",
+    "pl": "bez względu na, niezależnie od",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "午餐",
+    "pinyin": "wǔcān",
+    "pl": "obiad, lunch",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "误会",
+    "pinyin": "wùhuì",
+    "pl": "źle zrozumieć; nieporozumienie",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "吸",
+    "pinyin": "xī",
+    "pl": "ssać, wdychać, wchłaniać",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "西部",
+    "pinyin": "xībù",
+    "pl": "zachodnia część, zachodni region",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "西红柿",
+    "pinyin": "xīhóngshì",
+    "pl": "pomidor",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "吸引",
+    "pinyin": "xīyǐn",
+    "pl": "przyciągać, zainteresować",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "细",
+    "pinyin": "xì",
+    "pl": "cienki, drobny, szczegółowy",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "细心",
+    "pinyin": "xìxīn",
+    "pl": "uważny, staranny",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "下降",
+    "pinyin": "xiàjiàng",
+    "pl": "spadać, obniżać się",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "鲜",
+    "pinyin": "xiān",
+    "pl": "świeży",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "鲜花",
+    "pinyin": "xiānhuā",
+    "pl": "świeże kwiaty",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "咸",
+    "pinyin": "xián",
+    "pl": "słony",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "现金",
+    "pinyin": "xiànjīn",
+    "pl": "gotówka",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "羡慕",
+    "pinyin": "xiànmù",
+    "pl": "zazdrościć, podziwiać",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "线上",
+    "pinyin": "xiànshàng",
+    "pl": "online, w internecie",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "线下",
+    "pinyin": "xiànxià",
+    "pl": "offline, poza internetem",
+    "topic": "hsk4_40"
+  },
+  {
+    "hanzi": "现有",
+    "pinyin": "xiànyǒu",
+    "pl": "istniejący, obecnie dostępny",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "香",
+    "pinyin": "xiāng",
+    "pl": "pachnący, aromatyczny",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "相比",
+    "pinyin": "xiāngbǐ",
+    "pl": "porównywać z, zestawiać z",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "相反",
+    "pinyin": "xiāngfǎn",
+    "pl": "przeciwny; przeciwnie",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "相互",
+    "pinyin": "xiānghù",
+    "pl": "wzajemnie, nawzajem",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "相同",
+    "pinyin": "xiāngtóng",
+    "pl": "taki sam, identyczny",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "详细",
+    "pinyin": "xiángxì",
+    "pl": "szczegółowy, dokładny",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "响",
+    "pinyin": "xiǎng",
+    "pl": "wydawać dźwięk, dzwonić; głośny",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "想法",
+    "pinyin": "xiǎngfǎ",
+    "pl": "myśl, pomysł, opinia",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "项",
+    "pinyin": "xiàng",
+    "pl": "klasyfikator projektów, pozycji",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "消息",
+    "pinyin": "xiāoxi",
+    "pl": "wiadomość, informacja, nowina",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "小吃",
+    "pinyin": "xiǎochī",
+    "pl": "przekąska, lekki posiłek",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "小伙子",
+    "pinyin": "xiǎohuǒzi",
+    "pl": "młody mężczyzna, chłopak",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "小说",
+    "pinyin": "xiǎoshuō",
+    "pl": "powieść, fikcja literacka",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "小组",
+    "pinyin": "xiǎozǔ",
+    "pl": "mała grupa, zespół",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "效果",
+    "pinyin": "xiàoguǒ",
+    "pl": "efekt, rezultat",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "笑话",
+    "pinyin": "xiàohua",
+    "pl": "żart, śmiech; żartować, wyśmiewać",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "血",
+    "pinyin": "xiě",
+    "pl": "krew",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "心",
+    "pinyin": "xīn",
+    "pl": "serce",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "辛苦",
+    "pinyin": "xīnkǔ",
+    "pl": "ciężki, żmudny; ciężko pracować",
+    "topic": "hsk4_41"
+  },
+  {
+    "hanzi": "心情",
+    "pinyin": "xīnqíng",
+    "pl": "nastrój, samopoczucie",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "信号",
+    "pinyin": "xìnhào",
+    "pl": "sygnał",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "信息",
+    "pinyin": "xìnxī",
+    "pl": "informacja, wiadomość",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "信心",
+    "pinyin": "xìnxīn",
+    "pl": "pewność siebie, wiara",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "兴奋",
+    "pinyin": "xīngfèn",
+    "pl": "podekscytowany; ekscytować",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "星星",
+    "pinyin": "xīngxing",
+    "pl": "gwiazda",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "醒",
+    "pinyin": "xǐng",
+    "pl": "budzić się, wytrzeźwieć",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "性",
+    "pinyin": "xìng",
+    "pl": "natura, charakter, cecha (przyrostek)",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "性别",
+    "pinyin": "xìngbié",
+    "pl": "płeć",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "幸福",
+    "pinyin": "xìngfú",
+    "pl": "szczęście; szczęśliwy",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "性格",
+    "pinyin": "xìnggé",
+    "pl": "charakter, osobowość",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "兄弟",
+    "pinyin": "xiōngdì",
+    "pl": "bracia",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "熊",
+    "pinyin": "xióng",
+    "pl": "niedźwiedź",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "修",
+    "pinyin": "xiū",
+    "pl": "naprawiać",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "修理",
+    "pinyin": "xiūlǐ",
+    "pl": "naprawiać, reperować",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "许多",
+    "pinyin": "xǔduō",
+    "pl": "wiele, liczne",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "学费",
+    "pinyin": "xuéfèi",
+    "pl": "czesne, opłata za naukę",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "学院",
+    "pinyin": "xuéyuàn",
+    "pl": "uczelnia, akademia, instytut",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "压",
+    "pinyin": "yā",
+    "pl": "naciskać, dociskać, przygniatać",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "压力",
+    "pinyin": "yālì",
+    "pl": "presja, stres",
+    "topic": "hsk4_42"
+  },
+  {
+    "hanzi": "牙膏",
+    "pinyin": "yágāo",
+    "pl": "pasta do zębów",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "亚洲",
+    "pinyin": "Yàzhōu",
+    "pl": "Azja",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "烟",
+    "pinyin": "yān",
+    "pl": "dym; papieros",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "盐",
+    "pinyin": "yán",
+    "pl": "sól",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "严格",
+    "pinyin": "yángé",
+    "pl": "surowy, rygorystyczny; ściśle ograniczać",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "研究",
+    "pinyin": "yánjiū",
+    "pl": "badać, prowadzić badania",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "研究生",
+    "pinyin": "yánjiūshēng",
+    "pl": "student studiów magisterskich/doktoranckich",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "严重",
+    "pinyin": "yánzhòng",
+    "pl": "poważny, ciężki",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "演",
+    "pinyin": "yǎn",
+    "pl": "grać, występować, odgrywać",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "演唱",
+    "pinyin": "yǎnchàng",
+    "pl": "śpiewać, wykonywać utwór",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "演出",
+    "pinyin": "yǎnchū",
+    "pl": "występować, dawać przedstawienie",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "眼镜",
+    "pinyin": "yǎnjìng",
+    "pl": "okulary",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "眼前",
+    "pinyin": "yǎnqián",
+    "pl": "przed oczami; w tej chwili",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "演员",
+    "pinyin": "yǎnyuán",
+    "pl": "aktor, wykonawca",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "阳光",
+    "pinyin": "yángguāng",
+    "pl": "światło słoneczne, słońce",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "养成",
+    "pinyin": "yǎngchéng",
+    "pl": "kształtować, wyrabiać (np. nawyk)",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "样子",
+    "pinyin": "yàngzi",
+    "pl": "wygląd, sposób, forma",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "邀请",
+    "pinyin": "yāoqǐng",
+    "pl": "zapraszać, zaproszenie",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "要是",
+    "pinyin": "yàoshi",
+    "pl": "jeśli, gdyby",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "钥匙",
+    "pinyin": "yàoshi",
+    "pl": "klucz",
+    "topic": "hsk4_43"
+  },
+  {
+    "hanzi": "也许",
+    "pinyin": "yěxǔ",
+    "pl": "może, być może",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "夜",
+    "pinyin": "yè",
+    "pl": "noc; klasyfikator części nocy",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "夜晚",
+    "pinyin": "yèwǎn",
+    "pl": "noc, wieczór",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "叶子",
+    "pinyin": "yèzi",
+    "pl": "liść",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "一切",
+    "pinyin": "yíqiè",
+    "pl": "wszystko",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "已",
+    "pinyin": "yǐ",
+    "pl": "już",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "以内",
+    "pinyin": "yǐnèi",
+    "pl": "wewnątrz, w granicach",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "意见",
+    "pinyin": "yìjiàn",
+    "pl": "opinia, zdanie",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "一生",
+    "pinyin": "yìshēng",
+    "pl": "całe życie, żywot",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "艺术",
+    "pinyin": "yìshù",
+    "pl": "sztuka",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "因此",
+    "pinyin": "yīncǐ",
+    "pl": "dlatego, zatem",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "引起",
+    "pinyin": "yǐnqǐ",
+    "pl": "powodować, wywoływać",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "印象",
+    "pinyin": "yìnxiàng",
+    "pl": "wrażenie",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "赢",
+    "pinyin": "yíng",
+    "pl": "wygrywać, zwyciężać",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "赢得",
+    "pinyin": "yíngdé",
+    "pl": "zdobywać, wygrywać",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "应聘",
+    "pinyin": "yìngpìn",
+    "pl": "ubiegać się o pracę, odpowiadać na ofertę pracy",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "勇敢",
+    "pinyin": "yǒnggǎn",
+    "pl": "odważny, dzielny",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "永远",
+    "pinyin": "yǒngyuǎn",
+    "pl": "na zawsze, wiecznie",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "用来",
+    "pinyin": "yònglái",
+    "pl": "służyć do, być używanym do",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "用于",
+    "pinyin": "yòngyú",
+    "pl": "być stosowanym do, być przeznaczonym do",
+    "topic": "hsk4_44"
+  },
+  {
+    "hanzi": "优点",
+    "pinyin": "yōudiǎn",
+    "pl": "zaleta, mocna strona",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "幽默",
+    "pinyin": "yōumò",
+    "pl": "humorystyczny, dowcipny",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "优秀",
+    "pinyin": "yōuxiù",
+    "pl": "doskonały, znakomity",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "由",
+    "pinyin": "yóu",
+    "pl": "przez, od, za pośrednictwem, z powodu",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "油",
+    "pinyin": "yóu",
+    "pl": "olej, tłuszcz",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "尤其",
+    "pinyin": "yóuqí",
+    "pl": "zwłaszcza, szczególnie",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "游玩",
+    "pinyin": "yóuwán",
+    "pl": "bawić się, zwiedzać, spędzać czas na rozrywce",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "由于",
+    "pinyin": "yóuyú",
+    "pl": "z powodu, ze względu na",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "友好",
+    "pinyin": "yǒuhǎo",
+    "pl": "przyjazny, życzliwy",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "友情",
+    "pinyin": "yǒuqíng",
+    "pl": "przyjaźń",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "有趣",
+    "pinyin": "yǒuqù",
+    "pl": "interesujący, zabawny",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "有效",
+    "pinyin": "yǒuxiào",
+    "pl": "skuteczny, efektywny",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "友谊",
+    "pinyin": "yǒuyì",
+    "pl": "przyjaźń",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "有着",
+    "pinyin": "yǒuzhe",
+    "pl": "mieć, posiadać",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "愉快",
+    "pinyin": "yúkuài",
+    "pl": "przyjemny, radosny",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "于是",
+    "pinyin": "yúshì",
+    "pl": "wobec tego, więc",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "与",
+    "pinyin": "yǔ",
+    "pl": "z; i, oraz",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "语法",
+    "pinyin": "yǔfǎ",
+    "pl": "gramatyka",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "预习",
+    "pinyin": "yùxí",
+    "pl": "przygotowywać się do lekcji, przerabiać materiał wcześniej",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "原来",
+    "pinyin": "yuánlái",
+    "pl": "pierwotny, dawny; pierwotnie, tak naprawdę",
+    "topic": "hsk4_45"
+  },
+  {
+    "hanzi": "原谅",
+    "pinyin": "yuánliàng",
+    "pl": "wybaczać, usprawiedliwiać",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "原因",
+    "pinyin": "yuányīn",
+    "pl": "przyczyna, powód",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "远离",
+    "pinyin": "yuǎnlí",
+    "pl": "trzymać się z dala od, oddalać się od",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "院长",
+    "pinyin": "yuànzhǎng",
+    "pl": "dziekan, dyrektor instytutu lub uczelni",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "院子",
+    "pinyin": "yuànzi",
+    "pl": "dziedziniec, podwórze",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "约",
+    "pinyin": "yuē",
+    "pl": "umawiać się, ustalać; około",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "约会",
+    "pinyin": "yuēhuì",
+    "pl": "umawiać się, spotykać; randka, spotkanie",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "月饼",
+    "pinyin": "yuèbing",
+    "pl": "ciastko księżycowe",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "阅读",
+    "pinyin": "yuèdú",
+    "pl": "czytać, czytać na głos",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "月份",
+    "pinyin": "yuèfèn",
+    "pl": "miesiąc",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "云",
+    "pinyin": "yún",
+    "pl": "chmura",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "允许",
+    "pinyin": "yǔnxǔ",
+    "pl": "pozwalać, zezwalać",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "杂志",
+    "pinyin": "zázhì",
+    "pl": "czasopismo, magazyn",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "再次",
+    "pinyin": "zàicì",
+    "pl": "ponownie, jeszcze raz",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "再说",
+    "pinyin": "zàishuō",
+    "pl": "odłożyć na później; poza tym, ponadto",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "暂时",
+    "pinyin": "zànshí",
+    "pl": "tymczasowy; na razie",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "暂停",
+    "pinyin": "zàntíng",
+    "pl": "zawieszać, wstrzymywać, robić przerwę",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "早餐",
+    "pinyin": "zǎocān",
+    "pl": "śniadanie",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "早晨",
+    "pinyin": "zǎochen",
+    "pl": "poranek, rano",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "责任",
+    "pinyin": "zérèn",
+    "pl": "odpowiedzialność, obowiązek",
+    "topic": "hsk4_46"
+  },
+  {
+    "hanzi": "增加",
+    "pinyin": "zēngjiā",
+    "pl": "zwiększać, dodawać",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "增长",
+    "pinyin": "zēngzhǎng",
+    "pl": "wzrastać, zwiększać się",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "招聘",
+    "pinyin": "zhāopìn",
+    "pl": "rekrutować, zatrudniać",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "着",
+    "pinyin": "zháo",
+    "pl": "dotykać; dosięgnąć; zapalić się",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "着火",
+    "pinyin": "zháohuǒ",
+    "pl": "zapalić się, stanąć w ogniu",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "者",
+    "pinyin": "zhě",
+    "pl": "osoba, ktoś (przyrostek)",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "真正",
+    "pinyin": "zhēnzhèng",
+    "pl": "prawdziwy, autentyczny; naprawdę",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "整",
+    "pinyin": "zhěng",
+    "pl": "cały, kompletny",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "整个",
+    "pinyin": "zhěnggè",
+    "pl": "cały, cały dany",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "整理",
+    "pinyin": "zhěnglǐ",
+    "pl": "porządkować, układać",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "证",
+    "pinyin": "zhèng",
+    "pl": "zaświadczenie, dowód, dokument",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "正常",
+    "pinyin": "zhèngcháng",
+    "pl": "normalny, prawidłowy",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "正好",
+    "pinyin": "zhènghǎo",
+    "pl": "akurat, dokładnie w sam raz; przypadkiem",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "证件",
+    "pinyin": "zhèngjiàn",
+    "pl": "dokument tożsamości, dokumenty",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "证明",
+    "pinyin": "zhèngmíng",
+    "pl": "udowadniać, wykazywać; dowód, zaświadczenie",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "正确",
+    "pinyin": "zhèngquè",
+    "pl": "poprawny, prawidłowy",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "正式",
+    "pinyin": "zhèngshì",
+    "pl": "formalny, oficjalny",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "之",
+    "pinyin": "zhī",
+    "pl": "partykuła klasyczna, element języka pisanego",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "支持",
+    "pinyin": "zhīchí",
+    "pl": "wspierać, popierać",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "支付",
+    "pinyin": "zhīfù",
+    "pl": "płacić (pieniądze)",
+    "topic": "hsk4_47"
+  },
+  {
+    "hanzi": "之后",
+    "pinyin": "zhīhòu",
+    "pl": "po, później, za",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "之间",
+    "pinyin": "zhījiān",
+    "pl": "między, pomiędzy",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "之前",
+    "pinyin": "zhīqián",
+    "pl": "przed, wcześniej",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "知识",
+    "pinyin": "zhīshi",
+    "pl": "wiedza",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "之中",
+    "pinyin": "zhīzhōng",
+    "pl": "wśród, wewnątrz",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "值",
+    "pinyin": "zhí",
+    "pl": "być wartym, mieć określoną wartość; wartościowy",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "值得",
+    "pinyin": "zhídé",
+    "pl": "być wartym, zasługiwać na",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "直接",
+    "pinyin": "zhíjiē",
+    "pl": "bezpośredni, prosty",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "植物",
+    "pinyin": "zhíwù",
+    "pl": "roślina, roślinność",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "职业",
+    "pinyin": "zhíyè",
+    "pl": "zawód, profesja",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "指",
+    "pinyin": "zhǐ",
+    "pl": "wskazywać, pokazywać palcem",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "指出",
+    "pinyin": "zhǐchū",
+    "pl": "wskazywać, zwracać uwagę na",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "只好",
+    "pinyin": "zhǐhǎo",
+    "pl": "nie mieć wyboru, być zmuszonym",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "纸巾",
+    "pinyin": "zhǐjīn",
+    "pl": "chusteczka higieniczna, serwetka",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "质量",
+    "pinyin": "zhìliàng",
+    "pl": "jakość",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "至少",
+    "pinyin": "zhìshǎo",
+    "pl": "co najmniej, przynajmniej",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "中餐",
+    "pinyin": "zhōngcān",
+    "pl": "chiński posiłek, kuchnia chińska",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "中年",
+    "pinyin": "zhōngnián",
+    "pl": "wiek średni",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "种",
+    "pinyin": "zhòng",
+    "pl": "sadzić, uprawiać",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "重",
+    "pinyin": "zhòng",
+    "pl": "waga, znaczenie; ciężki, ważny",
+    "topic": "hsk4_48"
+  },
+  {
+    "hanzi": "重点",
+    "pinyin": "zhòngdiǎn",
+    "pl": "kluczowy punkt, nacisk; głównie",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "重视",
+    "pinyin": "zhòngshì",
+    "pl": "przywiązywać wagę do, cenić",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "周围",
+    "pinyin": "zhōuwéi",
+    "pl": "wokół, otoczenie",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "主意",
+    "pinyin": "zhǔyi",
+    "pl": "pomysł, idea, plan",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "祝",
+    "pinyin": "zhù",
+    "pl": "życzyć, składać życzenia",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "祝贺",
+    "pinyin": "zhùhè",
+    "pl": "gratulować, składać gratulacje",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "著名",
+    "pinyin": "zhùmíng",
+    "pl": "sławny, znany",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "专门",
+    "pinyin": "zhuānmén",
+    "pl": "specjalnie, konkretnie; specjalny",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "专业",
+    "pinyin": "zhuānyè",
+    "pl": "specjalność, kierunek studiów; zawodowy, specjalistyczny",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "转",
+    "pinyin": "zhuǎn",
+    "pl": "obracać, skręcać, przekazywać",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "转发",
+    "pinyin": "zhuǎnfā",
+    "pl": "przekazywać dalej (wiadomość), udostępniać",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "转机",
+    "pinyin": "zhuǎnjī",
+    "pl": "przesiadać się (w podróży lotniczej)",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "赚",
+    "pinyin": "zhuàn",
+    "pl": "zarabiać, osiągać zysk",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "装",
+    "pinyin": "zhuāng",
+    "pl": "ładować, pakować, udawać, instalować",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "准",
+    "pinyin": "zhǔn",
+    "pl": "dokładny, precyzyjny, standardowy; na pewno",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "准确",
+    "pinyin": "zhǔnquè",
+    "pl": "dokładny, precyzyjny",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "准时",
+    "pinyin": "zhǔnshí",
+    "pl": "punktualny, na czas",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "资料",
+    "pinyin": "zīliào",
+    "pl": "materiały, dane, informacje",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "仔细",
+    "pinyin": "zǐxì",
+    "pl": "uważny, staranny, dokładny",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "自",
+    "pinyin": "zì",
+    "pl": "od, od czasu; sam, własny",
+    "topic": "hsk4_49"
+  },
+  {
+    "hanzi": "自然",
+    "pinyin": "zìrán",
+    "pl": "natura; naturalny; naturalnie, oczywiście",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "自习",
+    "pinyin": "zìxí",
+    "pl": "uczyć się samodzielnie",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "自信",
+    "pinyin": "zìxìn",
+    "pl": "wierzyć w siebie; pewność siebie; pewny siebie",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "自学",
+    "pinyin": "zìxué",
+    "pl": "uczyć się samodzielnie",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "总结",
+    "pinyin": "zǒngjié",
+    "pl": "podsumowywać; podsumowanie",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "租",
+    "pinyin": "zū",
+    "pl": "wynajmować",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "组",
+    "pinyin": "zǔ",
+    "pl": "grupa, zespół; organizować; klasyfikator grup",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "最终",
+    "pinyin": "zuìzhōng",
+    "pl": "ostateczny, końcowy",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "尊重",
+    "pinyin": "zūnzhòng",
+    "pl": "szanować, cenić; szanowany",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "左右",
+    "pinyin": "zuǒyòu",
+    "pl": "około, mniej więcej; lewa i prawa strona; kontrolować",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "座",
+    "pinyin": "zuò",
+    "pl": "miejsce, siedzenie; klasyfikator siedzeń",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "做法",
+    "pinyin": "zuòfǎ",
+    "pl": "sposób postępowania, metoda",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "作家",
+    "pinyin": "zuòjiā",
+    "pl": "pisarz, autorka/pisarz",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "做梦",
+    "pinyin": "zuòmèng",
+    "pl": "śnić, mieć sen",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "作品",
+    "pinyin": "zuòpǐn",
+    "pl": "dzieło, utwór, kompozycja",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "作为",
+    "pinyin": "zuòwéi",
+    "pl": "działać jako, pełnić rolę; jako",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "座位",
+    "pinyin": "zuòwèi",
+    "pl": "miejsce siedzące, siedzenie",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "作文",
+    "pinyin": "zuòwén",
+    "pl": "wypracowanie; pisać wypracowanie",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "作用",
+    "pinyin": "zuòyòng",
+    "pl": "funkcja, rola; pełnić funkcję",
+    "topic": "hsk4_50"
+  },
+  {
+    "hanzi": "作者",
+    "pinyin": "zuòzhě",
+    "pl": "autor, autorka",
+    "topic": "hsk4_50"
   }
 ]
